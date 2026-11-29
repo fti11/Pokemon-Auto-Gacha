@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 390,
-  "updatedAt": "2026-11-28T23:56:55.042Z",
+  "totalPulls": 391,
+  "updatedAt": "2026-11-29T04:56:53.339Z",
   "lastPull": {
-    "id": 11,
-    "name": "metapod",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/11.png",
+    "id": 504,
+    "name": "patrat",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/504.png",
     "types": [
-      "bug"
+      "normal"
     ],
-    "totalStats": 205,
+    "totalStats": 255,
     "grade": "N",
-    "pulledAt": "2026-11-28T23:56:55.042Z"
+    "pulledAt": "2026-11-29T04:56:53.339Z"
   },
   "pulls": [
+    {
+      "id": 504,
+      "name": "patrat",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/504.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 255,
+      "grade": "N",
+      "pulledAt": "2026-11-29T04:56:53.339Z"
+    },
     {
       "id": 11,
       "name": "metapod",
@@ -117,17 +128,6 @@
       "totalStats": 525,
       "grade": "SR",
       "pulledAt": "2026-11-26T10:56:35.802Z"
-    },
-    {
-      "id": 181,
-      "name": "ampharos",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/181.png",
-      "types": [
-        "electric"
-      ],
-      "totalStats": 510,
-      "grade": "SR",
-      "pulledAt": "2026-11-26T02:15:49.606Z"
     }
   ],
   "pokemon": {
@@ -2761,10 +2761,10 @@
       "totalStats": 255,
       "grade": "N",
       "pulledAt": "2026-10-22T06:37:41.865Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-22T06:37:41.865Z",
-      "lastPulledAt": "2026-10-22T06:37:41.865Z"
+      "lastPulledAt": "2026-11-29T04:56:53.339Z"
     },
     "511": {
       "id": 511,
