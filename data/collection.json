@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 391,
-  "updatedAt": "2026-11-29T04:56:53.339Z",
+  "totalPulls": 392,
+  "updatedAt": "2026-11-29T13:54:43.188Z",
   "lastPull": {
-    "id": 504,
-    "name": "patrat",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/504.png",
+    "id": 574,
+    "name": "gothita",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/574.png",
     "types": [
-      "normal"
+      "psychic"
     ],
-    "totalStats": 255,
+    "totalStats": 290,
     "grade": "N",
-    "pulledAt": "2026-11-29T04:56:53.339Z"
+    "pulledAt": "2026-11-29T13:54:43.188Z"
   },
   "pulls": [
+    {
+      "id": 574,
+      "name": "gothita",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/574.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 290,
+      "grade": "N",
+      "pulledAt": "2026-11-29T13:54:43.188Z"
+    },
     {
       "id": 504,
       "name": "patrat",
@@ -117,17 +128,6 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-11-26T19:55:52.686Z"
-    },
-    {
-      "id": 700,
-      "name": "sylveon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/700.png",
-      "types": [
-        "fairy"
-      ],
-      "totalStats": 525,
-      "grade": "SR",
-      "pulledAt": "2026-11-26T10:56:35.802Z"
     }
   ],
   "pokemon": {
@@ -3056,6 +3056,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-13T17:41:40.417Z",
       "lastPulledAt": "2026-10-13T17:41:40.417Z"
+    },
+    "574": {
+      "id": 574,
+      "name": "gothita",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/574.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 290,
+      "grade": "N",
+      "pulledAt": "2026-11-29T13:54:43.188Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-29T13:54:43.188Z",
+      "lastPulledAt": "2026-11-29T13:54:43.188Z"
     },
     "576": {
       "id": 576,
