@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 393,
-  "updatedAt": "2026-11-29T21:29:36.967Z",
+  "totalPulls": 394,
+  "updatedAt": "2026-11-30T02:51:57.983Z",
   "lastPull": {
-    "id": 553,
-    "name": "krookodile",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/553.png",
+    "id": 584,
+    "name": "vanilluxe",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/584.png",
     "types": [
-      "ground",
-      "dark"
+      "ice"
     ],
-    "totalStats": 519,
+    "totalStats": 535,
     "grade": "SR",
-    "pulledAt": "2026-11-29T21:29:36.967Z"
+    "pulledAt": "2026-11-30T02:51:57.983Z"
   },
   "pulls": [
+    {
+      "id": 584,
+      "name": "vanilluxe",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/584.png",
+      "types": [
+        "ice"
+      ],
+      "totalStats": 535,
+      "grade": "SR",
+      "pulledAt": "2026-11-30T02:51:57.983Z"
+    },
     {
       "id": 553,
       "name": "krookodile",
@@ -118,17 +128,6 @@
       "totalStats": 475,
       "grade": "R",
       "pulledAt": "2026-11-27T11:20:43.786Z"
-    },
-    {
-      "id": 455,
-      "name": "carnivine",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/455.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 454,
-      "grade": "R",
-      "pulledAt": "2026-11-27T02:32:57.419Z"
     }
   ],
   "pokemon": {
@@ -3144,10 +3143,10 @@
       "totalStats": 535,
       "grade": "SR",
       "pulledAt": "2026-10-15T14:37:53.256Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-15T14:37:53.256Z",
-      "lastPulledAt": "2026-10-15T14:37:53.256Z"
+      "lastPulledAt": "2026-11-30T02:51:57.983Z"
     },
     "585": {
       "id": 585,
