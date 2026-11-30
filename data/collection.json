@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 394,
-  "updatedAt": "2026-11-30T02:51:57.983Z",
+  "totalPulls": 395,
+  "updatedAt": "2026-11-30T12:32:59.328Z",
   "lastPull": {
-    "id": 584,
-    "name": "vanilluxe",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/584.png",
+    "id": 362,
+    "name": "glalie",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/362.png",
     "types": [
       "ice"
     ],
-    "totalStats": 535,
-    "grade": "SR",
-    "pulledAt": "2026-11-30T02:51:57.983Z"
+    "totalStats": 480,
+    "grade": "R",
+    "pulledAt": "2026-11-30T12:32:59.328Z"
   },
   "pulls": [
+    {
+      "id": 362,
+      "name": "glalie",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/362.png",
+      "types": [
+        "ice"
+      ],
+      "totalStats": 480,
+      "grade": "R",
+      "pulledAt": "2026-11-30T12:32:59.328Z"
+    },
     {
       "id": 584,
       "name": "vanilluxe",
@@ -116,18 +127,6 @@
       "totalStats": 304,
       "grade": "N",
       "pulledAt": "2026-11-27T20:05:05.769Z"
-    },
-    {
-      "id": 779,
-      "name": "bruxish",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/779.png",
-      "types": [
-        "water",
-        "psychic"
-      ],
-      "totalStats": 475,
-      "grade": "R",
-      "pulledAt": "2026-11-27T11:20:43.786Z"
     }
   ],
   "pokemon": {
@@ -2124,10 +2123,10 @@
       "totalStats": 480,
       "grade": "R",
       "pulledAt": "2026-11-09T10:17:17.836Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-09T10:17:17.836Z",
-      "lastPulledAt": "2026-11-09T10:17:17.836Z"
+      "lastPulledAt": "2026-11-30T12:32:59.328Z"
     },
     "365": {
       "id": 365,
