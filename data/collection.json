@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 396,
-  "updatedAt": "2026-12-01T03:03:58.842Z",
+  "totalPulls": 397,
+  "updatedAt": "2026-12-01T20:51:07.514Z",
   "lastPull": {
-    "id": 866,
-    "name": "mr-rime",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/866.png",
+    "id": 909,
+    "name": "fuecoco",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/909.png",
     "types": [
-      "ice",
-      "psychic"
+      "fire"
     ],
-    "totalStats": 520,
-    "grade": "SR",
-    "pulledAt": "2026-12-01T03:03:58.842Z"
+    "totalStats": 310,
+    "grade": "N",
+    "pulledAt": "2026-12-01T20:51:07.514Z"
   },
   "pulls": [
+    {
+      "id": 909,
+      "name": "fuecoco",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/909.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 310,
+      "grade": "N",
+      "pulledAt": "2026-12-01T20:51:07.514Z"
+    },
     {
       "id": 866,
       "name": "mr-rime",
@@ -117,18 +127,6 @@
       "totalStats": 265,
       "grade": "N",
       "pulledAt": "2026-11-28T10:49:12.291Z"
-    },
-    {
-      "id": 171,
-      "name": "lanturn",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/171.png",
-      "types": [
-        "water",
-        "electric"
-      ],
-      "totalStats": 460,
-      "grade": "R",
-      "pulledAt": "2026-11-28T02:36:18.598Z"
     }
   ],
   "pokemon": {
@@ -4677,6 +4675,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-16T01:55:26.663Z",
       "lastPulledAt": "2026-09-16T01:55:26.663Z"
+    },
+    "909": {
+      "id": 909,
+      "name": "fuecoco",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/909.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 310,
+      "grade": "N",
+      "pulledAt": "2026-12-01T20:51:07.514Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-01T20:51:07.514Z",
+      "lastPulledAt": "2026-12-01T20:51:07.514Z"
     },
     "913": {
       "id": 913,
