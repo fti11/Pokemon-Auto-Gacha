@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 395,
-  "updatedAt": "2026-11-30T12:32:59.328Z",
+  "totalPulls": 396,
+  "updatedAt": "2026-12-01T03:03:58.842Z",
   "lastPull": {
-    "id": 362,
-    "name": "glalie",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/362.png",
+    "id": 866,
+    "name": "mr-rime",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/866.png",
     "types": [
-      "ice"
+      "ice",
+      "psychic"
     ],
-    "totalStats": 480,
-    "grade": "R",
-    "pulledAt": "2026-11-30T12:32:59.328Z"
+    "totalStats": 520,
+    "grade": "SR",
+    "pulledAt": "2026-12-01T03:03:58.842Z"
   },
   "pulls": [
+    {
+      "id": 866,
+      "name": "mr-rime",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/866.png",
+      "types": [
+        "ice",
+        "psychic"
+      ],
+      "totalStats": 520,
+      "grade": "SR",
+      "pulledAt": "2026-12-01T03:03:58.842Z"
+    },
     {
       "id": 362,
       "name": "glalie",
@@ -116,17 +129,6 @@
       "totalStats": 460,
       "grade": "R",
       "pulledAt": "2026-11-28T02:36:18.598Z"
-    },
-    {
-      "id": 712,
-      "name": "bergmite",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/712.png",
-      "types": [
-        "ice"
-      ],
-      "totalStats": 304,
-      "grade": "N",
-      "pulledAt": "2026-11-27T20:05:05.769Z"
     }
   ],
   "pokemon": {
@@ -4514,10 +4516,10 @@
       "totalStats": 520,
       "grade": "SR",
       "pulledAt": "2026-10-18T06:31:53.545Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-18T06:31:53.545Z",
-      "lastPulledAt": "2026-10-18T06:31:53.545Z"
+      "lastPulledAt": "2026-12-01T03:03:58.842Z"
     },
     "868": {
       "id": 868,
