@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 397,
-  "updatedAt": "2026-12-01T20:51:07.514Z",
+  "totalPulls": 398,
+  "updatedAt": "2026-12-02T16:29:09.941Z",
   "lastPull": {
-    "id": 909,
-    "name": "fuecoco",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/909.png",
+    "id": 891,
+    "name": "kubfu",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/891.png",
     "types": [
-      "fire"
+      "fighting"
     ],
-    "totalStats": 310,
+    "totalStats": 385,
     "grade": "N",
-    "pulledAt": "2026-12-01T20:51:07.514Z"
+    "pulledAt": "2026-12-02T16:29:09.941Z"
   },
   "pulls": [
+    {
+      "id": 891,
+      "name": "kubfu",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/891.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 385,
+      "grade": "N",
+      "pulledAt": "2026-12-02T16:29:09.941Z"
+    },
     {
       "id": 909,
       "name": "fuecoco",
@@ -115,18 +126,6 @@
       "totalStats": 355,
       "grade": "N",
       "pulledAt": "2026-11-28T18:31:04.026Z"
-    },
-    {
-      "id": 731,
-      "name": "pikipek",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/731.png",
-      "types": [
-        "normal",
-        "flying"
-      ],
-      "totalStats": 265,
-      "grade": "N",
-      "pulledAt": "2026-11-28T10:49:12.291Z"
     }
   ],
   "pokemon": {
@@ -4580,6 +4579,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-05T02:52:36.525Z",
       "lastPulledAt": "2026-11-05T02:52:36.525Z"
+    },
+    "891": {
+      "id": 891,
+      "name": "kubfu",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/891.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 385,
+      "grade": "N",
+      "pulledAt": "2026-12-02T16:29:09.941Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-02T16:29:09.941Z",
+      "lastPulledAt": "2026-12-02T16:29:09.941Z"
     },
     "892": {
       "id": 892,
