@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 400,
-  "updatedAt": "2026-12-04T09:46:07.304Z",
+  "totalPulls": 401,
+  "updatedAt": "2026-12-04T18:25:09.968Z",
   "lastPull": {
-    "id": 479,
-    "name": "rotom",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/479.png",
+    "id": 126,
+    "name": "magmar",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/126.png",
     "types": [
-      "electric",
-      "ghost"
+      "fire"
     ],
-    "totalStats": 440,
+    "totalStats": 495,
     "grade": "R",
-    "pulledAt": "2026-12-04T09:46:07.304Z"
+    "pulledAt": "2026-12-04T18:25:09.968Z"
   },
   "pulls": [
+    {
+      "id": 126,
+      "name": "magmar",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/126.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2026-12-04T18:25:09.968Z"
+    },
     {
       "id": 479,
       "name": "rotom",
@@ -117,17 +127,6 @@
       "totalStats": 290,
       "grade": "N",
       "pulledAt": "2026-11-29T13:54:43.188Z"
-    },
-    {
-      "id": 504,
-      "name": "patrat",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/504.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 255,
-      "grade": "N",
-      "pulledAt": "2026-11-29T04:56:53.339Z"
     }
   ],
   "pokemon": {
@@ -929,10 +928,10 @@
       "totalStats": 495,
       "grade": "R",
       "pulledAt": "2026-09-21T13:57:22.693Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-21T13:57:22.693Z",
-      "lastPulledAt": "2026-09-21T13:57:22.693Z"
+      "lastPulledAt": "2026-12-04T18:25:09.968Z"
     },
     "127": {
       "id": 127,
