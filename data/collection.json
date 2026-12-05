@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 403,
-  "updatedAt": "2026-12-05T08:57:36.918Z",
+  "totalPulls": 404,
+  "updatedAt": "2026-12-05T17:41:34.583Z",
   "lastPull": {
-    "id": 826,
-    "name": "orbeetle",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/826.png",
+    "id": 53,
+    "name": "persian",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/53.png",
     "types": [
-      "bug",
-      "psychic"
+      "normal"
     ],
-    "totalStats": 505,
-    "grade": "SR",
-    "pulledAt": "2026-12-05T08:57:36.918Z"
+    "totalStats": 440,
+    "grade": "R",
+    "pulledAt": "2026-12-05T17:41:34.583Z"
   },
   "pulls": [
+    {
+      "id": 53,
+      "name": "persian",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/53.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 440,
+      "grade": "R",
+      "pulledAt": "2026-12-05T17:41:34.583Z"
+    },
     {
       "id": 826,
       "name": "orbeetle",
@@ -117,17 +127,6 @@
       "totalStats": 480,
       "grade": "R",
       "pulledAt": "2026-11-30T12:32:59.328Z"
-    },
-    {
-      "id": 584,
-      "name": "vanilluxe",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/584.png",
-      "types": [
-        "ice"
-      ],
-      "totalStats": 535,
-      "grade": "SR",
-      "pulledAt": "2026-11-30T02:51:57.983Z"
     }
   ],
   "pokemon": {
@@ -487,6 +486,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-29T18:50:30.846Z",
       "lastPulledAt": "2026-10-31T17:56:19.751Z"
+    },
+    "53": {
+      "id": 53,
+      "name": "persian",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/53.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 440,
+      "grade": "R",
+      "pulledAt": "2026-12-05T17:41:34.583Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-05T17:41:34.583Z",
+      "lastPulledAt": "2026-12-05T17:41:34.583Z"
     },
     "54": {
       "id": 54,
