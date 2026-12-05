@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 402,
-  "updatedAt": "2026-12-05T01:07:16.241Z",
+  "totalPulls": 403,
+  "updatedAt": "2026-12-05T08:57:36.918Z",
   "lastPull": {
-    "id": 569,
-    "name": "garbodor",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/569.png",
+    "id": 826,
+    "name": "orbeetle",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/826.png",
     "types": [
-      "poison"
+      "bug",
+      "psychic"
     ],
-    "totalStats": 474,
-    "grade": "R",
-    "pulledAt": "2026-12-05T01:07:16.241Z"
+    "totalStats": 505,
+    "grade": "SR",
+    "pulledAt": "2026-12-05T08:57:36.918Z"
   },
   "pulls": [
+    {
+      "id": 826,
+      "name": "orbeetle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/826.png",
+      "types": [
+        "bug",
+        "psychic"
+      ],
+      "totalStats": 505,
+      "grade": "SR",
+      "pulledAt": "2026-12-05T08:57:36.918Z"
+    },
     {
       "id": 569,
       "name": "garbodor",
@@ -115,18 +128,6 @@
       "totalStats": 535,
       "grade": "SR",
       "pulledAt": "2026-11-30T02:51:57.983Z"
-    },
-    {
-      "id": 553,
-      "name": "krookodile",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/553.png",
-      "types": [
-        "ground",
-        "dark"
-      ],
-      "totalStats": 519,
-      "grade": "SR",
-      "pulledAt": "2026-11-29T21:29:36.967Z"
     }
   ],
   "pokemon": {
@@ -4348,6 +4349,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-30T12:15:07.276Z",
       "lastPulledAt": "2026-10-30T12:15:07.276Z"
+    },
+    "826": {
+      "id": 826,
+      "name": "orbeetle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/826.png",
+      "types": [
+        "bug",
+        "psychic"
+      ],
+      "totalStats": 505,
+      "grade": "SR",
+      "pulledAt": "2026-12-05T08:57:36.918Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-05T08:57:36.918Z",
+      "lastPulledAt": "2026-12-05T08:57:36.918Z"
     },
     "827": {
       "id": 827,
