@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 409,
-  "updatedAt": "2026-12-07T02:43:13.106Z",
+  "totalPulls": 410,
+  "updatedAt": "2026-12-07T12:09:11.862Z",
   "lastPull": {
-    "id": 286,
-    "name": "breloom",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/286.png",
+    "id": 1023,
+    "name": "iron-crown",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1023.png",
     "types": [
-      "grass",
-      "fighting"
+      "steel",
+      "psychic"
     ],
-    "totalStats": 460,
-    "grade": "R",
-    "pulledAt": "2026-12-07T02:43:13.106Z"
+    "totalStats": 590,
+    "grade": "SR",
+    "pulledAt": "2026-12-07T12:09:11.862Z"
   },
   "pulls": [
+    {
+      "id": 1023,
+      "name": "iron-crown",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1023.png",
+      "types": [
+        "steel",
+        "psychic"
+      ],
+      "totalStats": 590,
+      "grade": "SR",
+      "pulledAt": "2026-12-07T12:09:11.862Z"
+    },
     {
       "id": 286,
       "name": "breloom",
@@ -117,18 +129,6 @@
       "totalStats": 495,
       "grade": "R",
       "pulledAt": "2026-12-04T18:25:09.968Z"
-    },
-    {
-      "id": 479,
-      "name": "rotom",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/479.png",
-      "types": [
-        "electric",
-        "ghost"
-      ],
-      "totalStats": 440,
-      "grade": "R",
-      "pulledAt": "2026-12-04T09:46:07.304Z"
     }
   ],
   "pokemon": {
@@ -5470,6 +5470,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-30T13:58:08.729Z",
       "lastPulledAt": "2026-09-30T13:58:08.729Z"
+    },
+    "1023": {
+      "id": 1023,
+      "name": "iron-crown",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1023.png",
+      "types": [
+        "steel",
+        "psychic"
+      ],
+      "totalStats": 590,
+      "grade": "SR",
+      "pulledAt": "2026-12-07T12:09:11.862Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-07T12:09:11.862Z",
+      "lastPulledAt": "2026-12-07T12:09:11.862Z"
     },
     "1024": {
       "id": 1024,
