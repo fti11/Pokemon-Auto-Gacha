@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 410,
-  "updatedAt": "2026-12-07T12:09:11.862Z",
+  "totalPulls": 411,
+  "updatedAt": "2026-12-08T01:52:48.736Z",
   "lastPull": {
-    "id": 1023,
-    "name": "iron-crown",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1023.png",
+    "id": 17,
+    "name": "pidgeotto",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/17.png",
     "types": [
-      "steel",
-      "psychic"
+      "normal",
+      "flying"
     ],
-    "totalStats": 590,
-    "grade": "SR",
-    "pulledAt": "2026-12-07T12:09:11.862Z"
+    "totalStats": 349,
+    "grade": "N",
+    "pulledAt": "2026-12-08T01:52:48.736Z"
   },
   "pulls": [
+    {
+      "id": 17,
+      "name": "pidgeotto",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/17.png",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "totalStats": 349,
+      "grade": "N",
+      "pulledAt": "2026-12-08T01:52:48.736Z"
+    },
     {
       "id": 1023,
       "name": "iron-crown",
@@ -118,17 +130,6 @@
       "totalStats": 474,
       "grade": "R",
       "pulledAt": "2026-12-05T01:07:16.241Z"
-    },
-    {
-      "id": 126,
-      "name": "magmar",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/126.png",
-      "types": [
-        "fire"
-      ],
-      "totalStats": 495,
-      "grade": "R",
-      "pulledAt": "2026-12-04T18:25:09.968Z"
     }
   ],
   "pokemon": {
@@ -241,6 +242,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-08T19:42:02.102Z",
       "lastPulledAt": "2026-11-08T19:42:02.102Z"
+    },
+    "17": {
+      "id": 17,
+      "name": "pidgeotto",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/17.png",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "totalStats": 349,
+      "grade": "N",
+      "pulledAt": "2026-12-08T01:52:48.736Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-08T01:52:48.736Z",
+      "lastPulledAt": "2026-12-08T01:52:48.736Z"
     },
     "18": {
       "id": 18,
