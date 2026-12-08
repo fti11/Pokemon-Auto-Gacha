@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 411,
-  "updatedAt": "2026-12-08T01:52:48.736Z",
+  "totalPulls": 412,
+  "updatedAt": "2026-12-08T12:31:19.296Z",
   "lastPull": {
-    "id": 17,
-    "name": "pidgeotto",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/17.png",
+    "id": 680,
+    "name": "doublade",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/680.png",
     "types": [
-      "normal",
-      "flying"
+      "steel",
+      "ghost"
     ],
-    "totalStats": 349,
-    "grade": "N",
-    "pulledAt": "2026-12-08T01:52:48.736Z"
+    "totalStats": 448,
+    "grade": "R",
+    "pulledAt": "2026-12-08T12:31:19.296Z"
   },
   "pulls": [
+    {
+      "id": 680,
+      "name": "doublade",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/680.png",
+      "types": [
+        "steel",
+        "ghost"
+      ],
+      "totalStats": 448,
+      "grade": "R",
+      "pulledAt": "2026-12-08T12:31:19.296Z"
+    },
     {
       "id": 17,
       "name": "pidgeotto",
@@ -119,17 +131,6 @@
       "totalStats": 505,
       "grade": "SR",
       "pulledAt": "2026-12-05T08:57:36.918Z"
-    },
-    {
-      "id": 569,
-      "name": "garbodor",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/569.png",
-      "types": [
-        "poison"
-      ],
-      "totalStats": 474,
-      "grade": "R",
-      "pulledAt": "2026-12-05T01:07:16.241Z"
     }
   ],
   "pokemon": {
@@ -3707,10 +3708,10 @@
       "totalStats": 448,
       "grade": "R",
       "pulledAt": "2026-09-26T01:44:00.041Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-26T01:44:00.041Z",
-      "lastPulledAt": "2026-09-26T01:44:00.041Z"
+      "lastPulledAt": "2026-12-08T12:31:19.296Z"
     },
     "683": {
       "id": 683,
