@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 412,
-  "updatedAt": "2026-12-08T12:31:19.296Z",
+  "totalPulls": 413,
+  "updatedAt": "2026-12-08T23:44:35.937Z",
   "lastPull": {
-    "id": 680,
-    "name": "doublade",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/680.png",
+    "id": 961,
+    "name": "wugtrio",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/961.png",
     "types": [
-      "steel",
-      "ghost"
+      "water"
     ],
-    "totalStats": 448,
+    "totalStats": 425,
     "grade": "R",
-    "pulledAt": "2026-12-08T12:31:19.296Z"
+    "pulledAt": "2026-12-08T23:44:35.937Z"
   },
   "pulls": [
+    {
+      "id": 961,
+      "name": "wugtrio",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/961.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 425,
+      "grade": "R",
+      "pulledAt": "2026-12-08T23:44:35.937Z"
+    },
     {
       "id": 680,
       "name": "doublade",
@@ -119,18 +129,6 @@
       "totalStats": 440,
       "grade": "R",
       "pulledAt": "2026-12-05T17:41:34.583Z"
-    },
-    {
-      "id": 826,
-      "name": "orbeetle",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/826.png",
-      "types": [
-        "bug",
-        "psychic"
-      ],
-      "totalStats": 505,
-      "grade": "SR",
-      "pulledAt": "2026-12-05T08:57:36.918Z"
     }
   ],
   "pokemon": {
@@ -5153,10 +5151,10 @@
       "totalStats": 425,
       "grade": "R",
       "pulledAt": "2026-09-16T01:53:27.192Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-16T01:53:27.192Z",
-      "lastPulledAt": "2026-09-16T01:53:27.192Z"
+      "lastPulledAt": "2026-12-08T23:44:35.937Z"
     },
     "963": {
       "id": 963,
