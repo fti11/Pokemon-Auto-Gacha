@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 416,
-  "updatedAt": "2026-12-10T11:13:15.611Z",
+  "totalPulls": 417,
+  "updatedAt": "2026-12-11T04:24:51.656Z",
   "lastPull": {
-    "id": 258,
-    "name": "mudkip",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/258.png",
+    "id": 965,
+    "name": "varoom",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/965.png",
     "types": [
-      "water"
+      "steel",
+      "poison"
     ],
-    "totalStats": 310,
+    "totalStats": 300,
     "grade": "N",
-    "pulledAt": "2026-12-10T11:13:15.611Z"
+    "pulledAt": "2026-12-11T04:24:51.656Z"
   },
   "pulls": [
+    {
+      "id": 965,
+      "name": "varoom",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/965.png",
+      "types": [
+        "steel",
+        "poison"
+      ],
+      "totalStats": 300,
+      "grade": "N",
+      "pulledAt": "2026-12-11T04:24:51.656Z"
+    },
     {
       "id": 258,
       "name": "mudkip",
@@ -116,17 +129,6 @@
       "totalStats": 530,
       "grade": "SR",
       "pulledAt": "2026-12-06T21:21:16.624Z"
-    },
-    {
-      "id": 36,
-      "name": "clefable",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/36.png",
-      "types": [
-        "fairy"
-      ],
-      "totalStats": 483,
-      "grade": "R",
-      "pulledAt": "2026-12-06T13:19:31.091Z"
     }
   ],
   "pokemon": {
@@ -5213,6 +5215,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-23T14:22:46.487Z",
       "lastPulledAt": "2026-10-15T09:57:56.359Z"
+    },
+    "965": {
+      "id": 965,
+      "name": "varoom",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/965.png",
+      "types": [
+        "steel",
+        "poison"
+      ],
+      "totalStats": 300,
+      "grade": "N",
+      "pulledAt": "2026-12-11T04:24:51.656Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-11T04:24:51.656Z",
+      "lastPulledAt": "2026-12-11T04:24:51.656Z"
     },
     "968": {
       "id": 968,
