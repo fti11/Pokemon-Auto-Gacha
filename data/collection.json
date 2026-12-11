@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 417,
-  "updatedAt": "2026-12-11T04:24:51.656Z",
+  "totalPulls": 418,
+  "updatedAt": "2026-12-11T21:08:18.320Z",
   "lastPull": {
-    "id": 965,
-    "name": "varoom",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/965.png",
+    "id": 269,
+    "name": "dustox",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/269.png",
     "types": [
-      "steel",
+      "bug",
       "poison"
     ],
-    "totalStats": 300,
+    "totalStats": 385,
     "grade": "N",
-    "pulledAt": "2026-12-11T04:24:51.656Z"
+    "pulledAt": "2026-12-11T21:08:18.320Z"
   },
   "pulls": [
+    {
+      "id": 269,
+      "name": "dustox",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/269.png",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "totalStats": 385,
+      "grade": "N",
+      "pulledAt": "2026-12-11T21:08:18.320Z"
+    },
     {
       "id": 965,
       "name": "varoom",
@@ -118,17 +130,6 @@
       "totalStats": 460,
       "grade": "R",
       "pulledAt": "2026-12-07T02:43:13.106Z"
-    },
-    {
-      "id": 818,
-      "name": "inteleon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/818.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 530,
-      "grade": "SR",
-      "pulledAt": "2026-12-06T21:21:16.624Z"
     }
   ],
   "pokemon": {
@@ -1816,6 +1817,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-27T13:02:42.603Z",
       "lastPulledAt": "2026-09-27T13:02:42.603Z"
+    },
+    "269": {
+      "id": 269,
+      "name": "dustox",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/269.png",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "totalStats": 385,
+      "grade": "N",
+      "pulledAt": "2026-12-11T21:08:18.320Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-11T21:08:18.320Z",
+      "lastPulledAt": "2026-12-11T21:08:18.320Z"
     },
     "270": {
       "id": 270,
