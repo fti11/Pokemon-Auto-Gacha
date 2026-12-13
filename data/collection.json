@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 420,
-  "updatedAt": "2026-12-13T02:36:01.294Z",
+  "totalPulls": 421,
+  "updatedAt": "2026-12-13T16:35:33.442Z",
   "lastPull": {
-    "id": 449,
-    "name": "hippopotas",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/449.png",
+    "id": 555,
+    "name": "darmanitan-standard",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/555.png",
     "types": [
-      "ground"
+      "fire"
     ],
-    "totalStats": 330,
-    "grade": "N",
-    "pulledAt": "2026-12-13T02:36:01.294Z"
+    "totalStats": 480,
+    "grade": "R",
+    "pulledAt": "2026-12-13T16:35:33.442Z"
   },
   "pulls": [
+    {
+      "id": 555,
+      "name": "darmanitan-standard",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/555.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 480,
+      "grade": "R",
+      "pulledAt": "2026-12-13T16:35:33.442Z"
+    },
     {
       "id": 449,
       "name": "hippopotas",
@@ -116,18 +127,6 @@
       "totalStats": 448,
       "grade": "R",
       "pulledAt": "2026-12-08T12:31:19.296Z"
-    },
-    {
-      "id": 17,
-      "name": "pidgeotto",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/17.png",
-      "types": [
-        "normal",
-        "flying"
-      ],
-      "totalStats": 349,
-      "grade": "N",
-      "pulledAt": "2026-12-08T01:52:48.736Z"
     }
   ],
   "pokemon": {
@@ -3090,6 +3089,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-29T21:29:36.967Z",
       "lastPulledAt": "2026-11-29T21:29:36.967Z"
+    },
+    "555": {
+      "id": 555,
+      "name": "darmanitan-standard",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/555.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 480,
+      "grade": "R",
+      "pulledAt": "2026-12-13T16:35:33.442Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-13T16:35:33.442Z",
+      "lastPulledAt": "2026-12-13T16:35:33.442Z"
     },
     "556": {
       "id": 556,
