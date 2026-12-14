@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 421,
-  "updatedAt": "2026-12-13T16:35:33.442Z",
+  "totalPulls": 422,
+  "updatedAt": "2026-12-14T06:42:51.449Z",
   "lastPull": {
-    "id": 555,
-    "name": "darmanitan-standard",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/555.png",
+    "id": 337,
+    "name": "lunatone",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/337.png",
     "types": [
-      "fire"
+      "rock",
+      "psychic"
     ],
-    "totalStats": 480,
+    "totalStats": 460,
     "grade": "R",
-    "pulledAt": "2026-12-13T16:35:33.442Z"
+    "pulledAt": "2026-12-14T06:42:51.449Z"
   },
   "pulls": [
+    {
+      "id": 337,
+      "name": "lunatone",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/337.png",
+      "types": [
+        "rock",
+        "psychic"
+      ],
+      "totalStats": 460,
+      "grade": "R",
+      "pulledAt": "2026-12-14T06:42:51.449Z"
+    },
     {
       "id": 555,
       "name": "darmanitan-standard",
@@ -115,18 +128,6 @@
       "totalStats": 425,
       "grade": "R",
       "pulledAt": "2026-12-08T23:44:35.937Z"
-    },
-    {
-      "id": 680,
-      "name": "doublade",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/680.png",
-      "types": [
-        "steel",
-        "ghost"
-      ],
-      "totalStats": 448,
-      "grade": "R",
-      "pulledAt": "2026-12-08T12:31:19.296Z"
     }
   ],
   "pokemon": {
@@ -2112,6 +2113,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-05T10:52:05.144Z",
       "lastPulledAt": "2026-10-05T10:52:05.144Z"
+    },
+    "337": {
+      "id": 337,
+      "name": "lunatone",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/337.png",
+      "types": [
+        "rock",
+        "psychic"
+      ],
+      "totalStats": 460,
+      "grade": "R",
+      "pulledAt": "2026-12-14T06:42:51.449Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-14T06:42:51.449Z",
+      "lastPulledAt": "2026-12-14T06:42:51.449Z"
     },
     "338": {
       "id": 338,
