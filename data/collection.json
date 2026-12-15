@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 422,
-  "updatedAt": "2026-12-14T06:42:51.449Z",
+  "totalPulls": 423,
+  "updatedAt": "2026-12-15T02:48:00.435Z",
   "lastPull": {
-    "id": 337,
-    "name": "lunatone",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/337.png",
+    "id": 528,
+    "name": "swoobat",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/528.png",
     "types": [
-      "rock",
-      "psychic"
+      "psychic",
+      "flying"
     ],
-    "totalStats": 460,
+    "totalStats": 425,
     "grade": "R",
-    "pulledAt": "2026-12-14T06:42:51.449Z"
+    "pulledAt": "2026-12-15T02:48:00.435Z"
   },
   "pulls": [
+    {
+      "id": 528,
+      "name": "swoobat",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/528.png",
+      "types": [
+        "psychic",
+        "flying"
+      ],
+      "totalStats": 425,
+      "grade": "R",
+      "pulledAt": "2026-12-15T02:48:00.435Z"
+    },
     {
       "id": 337,
       "name": "lunatone",
@@ -117,17 +129,6 @@
       "totalStats": 310,
       "grade": "N",
       "pulledAt": "2026-12-09T07:58:23.774Z"
-    },
-    {
-      "id": 961,
-      "name": "wugtrio",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/961.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 425,
-      "grade": "R",
-      "pulledAt": "2026-12-08T23:44:35.937Z"
     }
   ],
   "pokemon": {
@@ -3028,6 +3029,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-11T17:36:55.814Z",
       "lastPulledAt": "2026-11-11T17:36:55.814Z"
+    },
+    "528": {
+      "id": 528,
+      "name": "swoobat",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/528.png",
+      "types": [
+        "psychic",
+        "flying"
+      ],
+      "totalStats": 425,
+      "grade": "R",
+      "pulledAt": "2026-12-15T02:48:00.435Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-15T02:48:00.435Z",
+      "lastPulledAt": "2026-12-15T02:48:00.435Z"
     },
     "529": {
       "id": 529,
