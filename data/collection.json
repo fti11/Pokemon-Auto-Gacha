@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 423,
-  "updatedAt": "2026-12-15T02:48:00.435Z",
+  "totalPulls": 424,
+  "updatedAt": "2026-12-15T22:12:43.645Z",
   "lastPull": {
-    "id": 528,
-    "name": "swoobat",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/528.png",
+    "id": 491,
+    "name": "darkrai",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/491.png",
     "types": [
-      "psychic",
-      "flying"
+      "dark"
     ],
-    "totalStats": 425,
-    "grade": "R",
-    "pulledAt": "2026-12-15T02:48:00.435Z"
+    "totalStats": 600,
+    "grade": "SSR",
+    "pulledAt": "2026-12-15T22:12:43.645Z"
   },
   "pulls": [
+    {
+      "id": 491,
+      "name": "darkrai",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/491.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-15T22:12:43.645Z"
+    },
     {
       "id": 528,
       "name": "swoobat",
@@ -118,17 +128,6 @@
       "totalStats": 580,
       "grade": "SR",
       "pulledAt": "2026-12-09T23:04:19.279Z"
-    },
-    {
-      "id": 906,
-      "name": "sprigatito",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/906.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 310,
-      "grade": "N",
-      "pulledAt": "2026-12-09T07:58:23.774Z"
     }
   ],
   "pokemon": {
@@ -2842,10 +2841,10 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-09-16T01:54:11.142Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-16T01:54:11.142Z",
-      "lastPulledAt": "2026-09-16T01:54:11.142Z"
+      "lastPulledAt": "2026-12-15T22:12:43.645Z"
     },
     "492": {
       "id": 492,
