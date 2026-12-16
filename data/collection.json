@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 424,
-  "updatedAt": "2026-12-15T22:12:43.645Z",
+  "totalPulls": 425,
+  "updatedAt": "2026-12-16T09:50:53.917Z",
   "lastPull": {
-    "id": 491,
-    "name": "darkrai",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/491.png",
+    "id": 740,
+    "name": "crabominable",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/740.png",
     "types": [
-      "dark"
+      "fighting",
+      "ice"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2026-12-15T22:12:43.645Z"
+    "totalStats": 478,
+    "grade": "R",
+    "pulledAt": "2026-12-16T09:50:53.917Z"
   },
   "pulls": [
+    {
+      "id": 740,
+      "name": "crabominable",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/740.png",
+      "types": [
+        "fighting",
+        "ice"
+      ],
+      "totalStats": 478,
+      "grade": "R",
+      "pulledAt": "2026-12-16T09:50:53.917Z"
+    },
     {
       "id": 491,
       "name": "darkrai",
@@ -117,17 +130,6 @@
       "totalStats": 310,
       "grade": "N",
       "pulledAt": "2026-12-10T11:13:15.611Z"
-    },
-    {
-      "id": 245,
-      "name": "suicune",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/245.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 580,
-      "grade": "SR",
-      "pulledAt": "2026-12-09T23:04:19.279Z"
     }
   ],
   "pokemon": {
@@ -4178,6 +4180,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-23T21:43:59.142Z",
       "lastPulledAt": "2026-11-23T21:43:59.142Z"
+    },
+    "740": {
+      "id": 740,
+      "name": "crabominable",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/740.png",
+      "types": [
+        "fighting",
+        "ice"
+      ],
+      "totalStats": 478,
+      "grade": "R",
+      "pulledAt": "2026-12-16T09:50:53.917Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-16T09:50:53.917Z",
+      "lastPulledAt": "2026-12-16T09:50:53.917Z"
     },
     "742": {
       "id": 742,
