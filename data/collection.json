@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 425,
-  "updatedAt": "2026-12-16T09:50:53.917Z",
+  "totalPulls": 426,
+  "updatedAt": "2026-12-16T19:42:30.866Z",
   "lastPull": {
-    "id": 740,
-    "name": "crabominable",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/740.png",
+    "id": 610,
+    "name": "axew",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/610.png",
     "types": [
-      "fighting",
-      "ice"
+      "dragon"
     ],
-    "totalStats": 478,
-    "grade": "R",
-    "pulledAt": "2026-12-16T09:50:53.917Z"
+    "totalStats": 320,
+    "grade": "N",
+    "pulledAt": "2026-12-16T19:42:30.866Z"
   },
   "pulls": [
+    {
+      "id": 610,
+      "name": "axew",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/610.png",
+      "types": [
+        "dragon"
+      ],
+      "totalStats": 320,
+      "grade": "N",
+      "pulledAt": "2026-12-16T19:42:30.866Z"
+    },
     {
       "id": 740,
       "name": "crabominable",
@@ -119,17 +129,6 @@
       "totalStats": 300,
       "grade": "N",
       "pulledAt": "2026-12-11T04:24:51.656Z"
-    },
-    {
-      "id": 258,
-      "name": "mudkip",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/258.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 310,
-      "grade": "N",
-      "pulledAt": "2026-12-10T11:13:15.611Z"
     }
   ],
   "pokemon": {
@@ -3430,6 +3429,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-28T07:39:56.851Z",
       "lastPulledAt": "2026-10-28T07:39:56.851Z"
+    },
+    "610": {
+      "id": 610,
+      "name": "axew",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/610.png",
+      "types": [
+        "dragon"
+      ],
+      "totalStats": 320,
+      "grade": "N",
+      "pulledAt": "2026-12-16T19:42:30.866Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-16T19:42:30.866Z",
+      "lastPulledAt": "2026-12-16T19:42:30.866Z"
     },
     "611": {
       "id": 611,
