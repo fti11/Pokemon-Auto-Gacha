@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 429,
-  "updatedAt": "2026-12-17T14:14:55.250Z",
+  "totalPulls": 430,
+  "updatedAt": "2026-12-17T19:01:31.931Z",
   "lastPull": {
-    "id": 499,
-    "name": "pignite",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/499.png",
+    "id": 934,
+    "name": "garganacl",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/934.png",
     "types": [
-      "fire",
-      "fighting"
+      "rock"
     ],
-    "totalStats": 418,
-    "grade": "R",
-    "pulledAt": "2026-12-17T14:14:55.250Z"
+    "totalStats": 500,
+    "grade": "SR",
+    "pulledAt": "2026-12-17T19:01:31.931Z"
   },
   "pulls": [
+    {
+      "id": 934,
+      "name": "garganacl",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/934.png",
+      "types": [
+        "rock"
+      ],
+      "totalStats": 500,
+      "grade": "SR",
+      "pulledAt": "2026-12-17T19:01:31.931Z"
+    },
     {
       "id": 499,
       "name": "pignite",
@@ -118,17 +128,6 @@
       "totalStats": 480,
       "grade": "R",
       "pulledAt": "2026-12-13T16:35:33.442Z"
-    },
-    {
-      "id": 449,
-      "name": "hippopotas",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/449.png",
-      "types": [
-        "ground"
-      ],
-      "totalStats": 330,
-      "grade": "N",
-      "pulledAt": "2026-12-13T02:36:01.294Z"
     }
   ],
   "pokemon": {
@@ -5168,10 +5167,10 @@
       "totalStats": 500,
       "grade": "SR",
       "pulledAt": "2026-09-17T21:36:44.462Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-17T21:36:44.462Z",
-      "lastPulledAt": "2026-09-17T21:36:44.462Z"
+      "lastPulledAt": "2026-12-17T19:01:31.931Z"
     },
     "935": {
       "id": 935,
