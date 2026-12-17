@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 426,
-  "updatedAt": "2026-12-16T19:42:30.866Z",
+  "totalPulls": 427,
+  "updatedAt": "2026-12-17T01:06:12.596Z",
   "lastPull": {
-    "id": 610,
-    "name": "axew",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/610.png",
+    "id": 606,
+    "name": "beheeyem",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/606.png",
     "types": [
-      "dragon"
+      "psychic"
     ],
-    "totalStats": 320,
-    "grade": "N",
-    "pulledAt": "2026-12-16T19:42:30.866Z"
+    "totalStats": 485,
+    "grade": "R",
+    "pulledAt": "2026-12-17T01:06:12.596Z"
   },
   "pulls": [
+    {
+      "id": 606,
+      "name": "beheeyem",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/606.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 485,
+      "grade": "R",
+      "pulledAt": "2026-12-17T01:06:12.596Z"
+    },
     {
       "id": 610,
       "name": "axew",
@@ -117,18 +128,6 @@
       "totalStats": 385,
       "grade": "N",
       "pulledAt": "2026-12-11T21:08:18.320Z"
-    },
-    {
-      "id": 965,
-      "name": "varoom",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/965.png",
-      "types": [
-        "steel",
-        "poison"
-      ],
-      "totalStats": 300,
-      "grade": "N",
-      "pulledAt": "2026-12-11T04:24:51.656Z"
     }
   ],
   "pokemon": {
@@ -3429,6 +3428,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-28T07:39:56.851Z",
       "lastPulledAt": "2026-10-28T07:39:56.851Z"
+    },
+    "606": {
+      "id": 606,
+      "name": "beheeyem",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/606.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 485,
+      "grade": "R",
+      "pulledAt": "2026-12-17T01:06:12.596Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-17T01:06:12.596Z",
+      "lastPulledAt": "2026-12-17T01:06:12.596Z"
     },
     "610": {
       "id": 610,
