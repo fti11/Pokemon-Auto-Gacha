@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 430,
-  "updatedAt": "2026-12-17T19:01:31.931Z",
+  "totalPulls": 431,
+  "updatedAt": "2026-12-17T22:44:09.439Z",
   "lastPull": {
-    "id": 934,
-    "name": "garganacl",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/934.png",
+    "id": 95,
+    "name": "onix",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/95.png",
     "types": [
-      "rock"
+      "rock",
+      "ground"
     ],
-    "totalStats": 500,
-    "grade": "SR",
-    "pulledAt": "2026-12-17T19:01:31.931Z"
+    "totalStats": 385,
+    "grade": "N",
+    "pulledAt": "2026-12-17T22:44:09.439Z"
   },
   "pulls": [
+    {
+      "id": 95,
+      "name": "onix",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/95.png",
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "totalStats": 385,
+      "grade": "N",
+      "pulledAt": "2026-12-17T22:44:09.439Z"
+    },
     {
       "id": 934,
       "name": "garganacl",
@@ -117,17 +130,6 @@
       "totalStats": 460,
       "grade": "R",
       "pulledAt": "2026-12-14T06:42:51.449Z"
-    },
-    {
-      "id": 555,
-      "name": "darmanitan-standard",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/555.png",
-      "types": [
-        "fire"
-      ],
-      "totalStats": 480,
-      "grade": "R",
-      "pulledAt": "2026-12-13T16:35:33.442Z"
     }
   ],
   "pokemon": {
@@ -795,10 +797,10 @@
       "totalStats": 385,
       "grade": "N",
       "pulledAt": "2026-11-08T08:16:18.579Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-08T08:16:18.579Z",
-      "lastPulledAt": "2026-11-08T08:16:18.579Z"
+      "lastPulledAt": "2026-12-17T22:44:09.439Z"
     },
     "97": {
       "id": 97,
