@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 427,
-  "updatedAt": "2026-12-17T01:06:12.596Z",
+  "totalPulls": 428,
+  "updatedAt": "2026-12-17T07:08:25.104Z",
   "lastPull": {
-    "id": 606,
-    "name": "beheeyem",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/606.png",
+    "id": 176,
+    "name": "togetic",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/176.png",
     "types": [
-      "psychic"
+      "fairy",
+      "flying"
     ],
-    "totalStats": 485,
+    "totalStats": 405,
     "grade": "R",
-    "pulledAt": "2026-12-17T01:06:12.596Z"
+    "pulledAt": "2026-12-17T07:08:25.104Z"
   },
   "pulls": [
+    {
+      "id": 176,
+      "name": "togetic",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/176.png",
+      "types": [
+        "fairy",
+        "flying"
+      ],
+      "totalStats": 405,
+      "grade": "R",
+      "pulledAt": "2026-12-17T07:08:25.104Z"
+    },
     {
       "id": 606,
       "name": "beheeyem",
@@ -116,18 +129,6 @@
       "totalStats": 580,
       "grade": "SR",
       "pulledAt": "2026-12-12T10:59:56.170Z"
-    },
-    {
-      "id": 269,
-      "name": "dustox",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/269.png",
-      "types": [
-        "bug",
-        "poison"
-      ],
-      "totalStats": 385,
-      "grade": "N",
-      "pulledAt": "2026-12-11T21:08:18.320Z"
     }
   ],
   "pokemon": {
@@ -1335,6 +1336,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-10T10:40:47.126Z",
       "lastPulledAt": "2026-11-10T10:40:47.126Z"
+    },
+    "176": {
+      "id": 176,
+      "name": "togetic",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/176.png",
+      "types": [
+        "fairy",
+        "flying"
+      ],
+      "totalStats": 405,
+      "grade": "R",
+      "pulledAt": "2026-12-17T07:08:25.104Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-17T07:08:25.104Z",
+      "lastPulledAt": "2026-12-17T07:08:25.104Z"
     },
     "180": {
       "id": 180,
