@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 431,
-  "updatedAt": "2026-12-17T22:44:09.439Z",
+  "totalPulls": 432,
+  "updatedAt": "2026-12-18T01:48:01.039Z",
   "lastPull": {
-    "id": 95,
-    "name": "onix",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/95.png",
+    "id": 883,
+    "name": "arctovish",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/883.png",
     "types": [
-      "rock",
-      "ground"
+      "water",
+      "ice"
     ],
-    "totalStats": 385,
-    "grade": "N",
-    "pulledAt": "2026-12-17T22:44:09.439Z"
+    "totalStats": 505,
+    "grade": "SR",
+    "pulledAt": "2026-12-18T01:48:01.039Z"
   },
   "pulls": [
+    {
+      "id": 883,
+      "name": "arctovish",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/883.png",
+      "types": [
+        "water",
+        "ice"
+      ],
+      "totalStats": 505,
+      "grade": "SR",
+      "pulledAt": "2026-12-18T01:48:01.039Z"
+    },
     {
       "id": 95,
       "name": "onix",
@@ -118,18 +130,6 @@
       "totalStats": 425,
       "grade": "R",
       "pulledAt": "2026-12-15T02:48:00.435Z"
-    },
-    {
-      "id": 337,
-      "name": "lunatone",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/337.png",
-      "types": [
-        "rock",
-        "psychic"
-      ],
-      "totalStats": 460,
-      "grade": "R",
-      "pulledAt": "2026-12-14T06:42:51.449Z"
     }
   ],
   "pokemon": {
@@ -4848,6 +4848,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-16T15:31:13.640Z",
       "lastPulledAt": "2026-09-16T15:31:13.640Z"
+    },
+    "883": {
+      "id": 883,
+      "name": "arctovish",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/883.png",
+      "types": [
+        "water",
+        "ice"
+      ],
+      "totalStats": 505,
+      "grade": "SR",
+      "pulledAt": "2026-12-18T01:48:01.039Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-18T01:48:01.039Z",
+      "lastPulledAt": "2026-12-18T01:48:01.039Z"
     },
     "887": {
       "id": 887,
