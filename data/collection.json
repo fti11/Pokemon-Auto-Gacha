@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 434,
-  "updatedAt": "2026-12-18T13:57:10.578Z",
+  "totalPulls": 435,
+  "updatedAt": "2026-12-18T18:33:17.459Z",
   "lastPull": {
-    "id": 429,
-    "name": "mismagius",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/429.png",
+    "id": 375,
+    "name": "metang",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/375.png",
     "types": [
-      "ghost"
+      "steel",
+      "psychic"
     ],
-    "totalStats": 495,
+    "totalStats": 420,
     "grade": "R",
-    "pulledAt": "2026-12-18T13:57:10.578Z"
+    "pulledAt": "2026-12-18T18:33:17.459Z"
   },
   "pulls": [
+    {
+      "id": 375,
+      "name": "metang",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/375.png",
+      "types": [
+        "steel",
+        "psychic"
+      ],
+      "totalStats": 420,
+      "grade": "R",
+      "pulledAt": "2026-12-18T18:33:17.459Z"
+    },
     {
       "id": 429,
       "name": "mismagius",
@@ -117,18 +130,6 @@
       "totalStats": 320,
       "grade": "N",
       "pulledAt": "2026-12-16T19:42:30.866Z"
-    },
-    {
-      "id": 740,
-      "name": "crabominable",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/740.png",
-      "types": [
-        "fighting",
-        "ice"
-      ],
-      "totalStats": 478,
-      "grade": "R",
-      "pulledAt": "2026-12-16T09:50:53.917Z"
     }
   ],
   "pokemon": {
@@ -2333,6 +2334,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-10T21:33:34.172Z",
       "lastPulledAt": "2026-10-10T21:33:34.172Z"
+    },
+    "375": {
+      "id": 375,
+      "name": "metang",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/375.png",
+      "types": [
+        "steel",
+        "psychic"
+      ],
+      "totalStats": 420,
+      "grade": "R",
+      "pulledAt": "2026-12-18T18:33:17.459Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-18T18:33:17.459Z",
+      "lastPulledAt": "2026-12-18T18:33:17.459Z"
     },
     "376": {
       "id": 376,
