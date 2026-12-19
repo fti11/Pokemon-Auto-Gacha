@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 440,
-  "updatedAt": "2026-12-19T17:18:27.361Z",
+  "totalPulls": 441,
+  "updatedAt": "2026-12-19T20:19:03.734Z",
   "lastPull": {
-    "id": 27,
-    "name": "sandshrew",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/27.png",
+    "id": 221,
+    "name": "piloswine",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/221.png",
     "types": [
+      "ice",
       "ground"
     ],
-    "totalStats": 300,
-    "grade": "N",
-    "pulledAt": "2026-12-19T17:18:27.361Z"
+    "totalStats": 450,
+    "grade": "R",
+    "pulledAt": "2026-12-19T20:19:03.734Z"
   },
   "pulls": [
+    {
+      "id": 221,
+      "name": "piloswine",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/221.png",
+      "types": [
+        "ice",
+        "ground"
+      ],
+      "totalStats": 450,
+      "grade": "R",
+      "pulledAt": "2026-12-19T20:19:03.734Z"
+    },
     {
       "id": 27,
       "name": "sandshrew",
@@ -118,18 +131,6 @@
       "totalStats": 505,
       "grade": "SR",
       "pulledAt": "2026-12-18T01:48:01.039Z"
-    },
-    {
-      "id": 95,
-      "name": "onix",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/95.png",
-      "types": [
-        "rock",
-        "ground"
-      ],
-      "totalStats": 385,
-      "grade": "N",
-      "pulledAt": "2026-12-17T22:44:09.439Z"
     }
   ],
   "pokemon": {
@@ -1630,10 +1631,10 @@
       "totalStats": 450,
       "grade": "R",
       "pulledAt": "2026-09-16T01:54:49.180Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-16T01:54:49.180Z",
-      "lastPulledAt": "2026-09-16T01:54:49.180Z"
+      "lastPulledAt": "2026-12-19T20:19:03.734Z"
     },
     "223": {
       "id": 223,
