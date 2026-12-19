@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 437,
-  "updatedAt": "2026-12-19T01:27:01.484Z",
+  "totalPulls": 438,
+  "updatedAt": "2026-12-19T06:39:49.678Z",
   "lastPull": {
-    "id": 131,
-    "name": "lapras",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/131.png",
+    "id": 211,
+    "name": "qwilfish",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/211.png",
     "types": [
       "water",
-      "ice"
+      "poison"
     ],
-    "totalStats": 535,
-    "grade": "SR",
-    "pulledAt": "2026-12-19T01:27:01.484Z"
+    "totalStats": 440,
+    "grade": "R",
+    "pulledAt": "2026-12-19T06:39:49.678Z"
   },
   "pulls": [
+    {
+      "id": 211,
+      "name": "qwilfish",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/211.png",
+      "types": [
+        "water",
+        "poison"
+      ],
+      "totalStats": 440,
+      "grade": "R",
+      "pulledAt": "2026-12-19T06:39:49.678Z"
+    },
     {
       "id": 131,
       "name": "lapras",
@@ -119,18 +131,6 @@
       "totalStats": 418,
       "grade": "R",
       "pulledAt": "2026-12-17T14:14:55.250Z"
-    },
-    {
-      "id": 176,
-      "name": "togetic",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/176.png",
-      "types": [
-        "fairy",
-        "flying"
-      ],
-      "totalStats": 405,
-      "grade": "R",
-      "pulledAt": "2026-12-17T07:08:25.104Z"
     }
   ],
   "pokemon": {
@@ -1536,10 +1536,10 @@
       "totalStats": 440,
       "grade": "R",
       "pulledAt": "2026-09-20T00:35:55.454Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-20T00:35:55.454Z",
-      "lastPulledAt": "2026-10-20T12:17:55.218Z"
+      "lastPulledAt": "2026-12-19T06:39:49.678Z"
     },
     "212": {
       "id": 212,
