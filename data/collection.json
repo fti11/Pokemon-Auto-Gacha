@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 439,
-  "updatedAt": "2026-12-19T12:44:41.587Z",
+  "totalPulls": 440,
+  "updatedAt": "2026-12-19T17:18:27.361Z",
   "lastPull": {
-    "id": 791,
-    "name": "solgaleo",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/791.png",
+    "id": 27,
+    "name": "sandshrew",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/27.png",
     "types": [
-      "psychic",
-      "steel"
+      "ground"
     ],
-    "totalStats": 680,
-    "grade": "SSR",
-    "pulledAt": "2026-12-19T12:44:41.587Z"
+    "totalStats": 300,
+    "grade": "N",
+    "pulledAt": "2026-12-19T17:18:27.361Z"
   },
   "pulls": [
+    {
+      "id": 27,
+      "name": "sandshrew",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/27.png",
+      "types": [
+        "ground"
+      ],
+      "totalStats": 300,
+      "grade": "N",
+      "pulledAt": "2026-12-19T17:18:27.361Z"
+    },
     {
       "id": 791,
       "name": "solgaleo",
@@ -120,17 +130,6 @@
       "totalStats": 385,
       "grade": "N",
       "pulledAt": "2026-12-17T22:44:09.439Z"
-    },
-    {
-      "id": 934,
-      "name": "garganacl",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/934.png",
-      "types": [
-        "rock"
-      ],
-      "totalStats": 500,
-      "grade": "SR",
-      "pulledAt": "2026-12-17T19:01:31.931Z"
     }
   ],
   "pokemon": {
@@ -332,10 +331,10 @@
       "totalStats": 300,
       "grade": "N",
       "pulledAt": "2026-11-03T17:32:03.243Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-03T17:32:03.243Z",
-      "lastPulledAt": "2026-11-03T17:32:03.243Z"
+      "lastPulledAt": "2026-12-19T17:18:27.361Z"
     },
     "30": {
       "id": 30,
