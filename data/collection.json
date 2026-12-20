@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 444,
-  "updatedAt": "2026-12-20T07:17:19.648Z",
+  "totalPulls": 445,
+  "updatedAt": "2026-12-20T13:26:56.917Z",
   "lastPull": {
-    "id": 670,
-    "name": "floette",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/670.png",
+    "id": 778,
+    "name": "mimikyu-disguised",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/778.png",
     "types": [
+      "ghost",
       "fairy"
     ],
-    "totalStats": 371,
-    "grade": "N",
-    "pulledAt": "2026-12-20T07:17:19.648Z"
+    "totalStats": 476,
+    "grade": "R",
+    "pulledAt": "2026-12-20T13:26:56.917Z"
   },
   "pulls": [
+    {
+      "id": 778,
+      "name": "mimikyu-disguised",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/778.png",
+      "types": [
+        "ghost",
+        "fairy"
+      ],
+      "totalStats": 476,
+      "grade": "R",
+      "pulledAt": "2026-12-20T13:26:56.917Z"
+    },
     {
       "id": 670,
       "name": "floette",
@@ -116,18 +129,6 @@
       "totalStats": 316,
       "grade": "N",
       "pulledAt": "2026-12-18T22:22:55.945Z"
-    },
-    {
-      "id": 375,
-      "name": "metang",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/375.png",
-      "types": [
-        "steel",
-        "psychic"
-      ],
-      "totalStats": 420,
-      "grade": "R",
-      "pulledAt": "2026-12-18T18:33:17.459Z"
     }
   ],
   "pokemon": {
@@ -4473,6 +4474,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-17T12:27:03.600Z",
       "lastPulledAt": "2026-10-17T12:27:03.600Z"
+    },
+    "778": {
+      "id": 778,
+      "name": "mimikyu-disguised",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/778.png",
+      "types": [
+        "ghost",
+        "fairy"
+      ],
+      "totalStats": 476,
+      "grade": "R",
+      "pulledAt": "2026-12-20T13:26:56.917Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-20T13:26:56.917Z",
+      "lastPulledAt": "2026-12-20T13:26:56.917Z"
     },
     "779": {
       "id": 779,
