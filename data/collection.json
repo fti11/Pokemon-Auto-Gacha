@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 449,
-  "updatedAt": "2026-12-21T04:23:17.880Z",
+  "totalPulls": 450,
+  "updatedAt": "2026-12-21T12:06:14.940Z",
   "lastPull": {
-    "id": 335,
-    "name": "zangoose",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/335.png",
+    "id": 348,
+    "name": "armaldo",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/348.png",
     "types": [
-      "normal"
+      "rock",
+      "bug"
     ],
-    "totalStats": 458,
+    "totalStats": 495,
     "grade": "R",
-    "pulledAt": "2026-12-21T04:23:17.880Z"
+    "pulledAt": "2026-12-21T12:06:14.940Z"
   },
   "pulls": [
+    {
+      "id": 348,
+      "name": "armaldo",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/348.png",
+      "types": [
+        "rock",
+        "bug"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2026-12-21T12:06:14.940Z"
+    },
     {
       "id": 335,
       "name": "zangoose",
@@ -116,17 +129,6 @@
       "totalStats": 450,
       "grade": "R",
       "pulledAt": "2026-12-19T20:19:03.734Z"
-    },
-    {
-      "id": 27,
-      "name": "sandshrew",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/27.png",
-      "types": [
-        "ground"
-      ],
-      "totalStats": 300,
-      "grade": "N",
-      "pulledAt": "2026-12-19T17:18:27.361Z"
     }
   ],
   "pokemon": {
@@ -2285,6 +2287,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-31T23:48:31.927Z",
       "lastPulledAt": "2026-10-31T23:48:31.927Z"
+    },
+    "348": {
+      "id": 348,
+      "name": "armaldo",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/348.png",
+      "types": [
+        "rock",
+        "bug"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2026-12-21T12:06:14.940Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-21T12:06:14.940Z",
+      "lastPulledAt": "2026-12-21T12:06:14.940Z"
     },
     "353": {
       "id": 353,
