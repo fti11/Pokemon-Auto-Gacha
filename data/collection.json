@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 450,
-  "updatedAt": "2026-12-21T12:06:14.940Z",
+  "totalPulls": 451,
+  "updatedAt": "2026-12-21T20:59:56.210Z",
   "lastPull": {
-    "id": 348,
-    "name": "armaldo",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/348.png",
+    "id": 413,
+    "name": "wormadam-plant",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/413.png",
     "types": [
-      "rock",
-      "bug"
+      "bug",
+      "grass"
     ],
-    "totalStats": 495,
+    "totalStats": 424,
     "grade": "R",
-    "pulledAt": "2026-12-21T12:06:14.940Z"
+    "pulledAt": "2026-12-21T20:59:56.210Z"
   },
   "pulls": [
+    {
+      "id": 413,
+      "name": "wormadam-plant",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/413.png",
+      "types": [
+        "bug",
+        "grass"
+      ],
+      "totalStats": 424,
+      "grade": "R",
+      "pulledAt": "2026-12-21T20:59:56.210Z"
+    },
     {
       "id": 348,
       "name": "armaldo",
@@ -117,18 +129,6 @@
       "totalStats": 295,
       "grade": "N",
       "pulledAt": "2026-12-19T23:09:50.432Z"
-    },
-    {
-      "id": 221,
-      "name": "piloswine",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/221.png",
-      "types": [
-        "ice",
-        "ground"
-      ],
-      "totalStats": 450,
-      "grade": "R",
-      "pulledAt": "2026-12-19T20:19:03.734Z"
     }
   ],
   "pokemon": {
@@ -2581,10 +2581,10 @@
       "totalStats": 424,
       "grade": "R",
       "pulledAt": "2026-10-09T03:25:49.211Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-09T03:25:49.211Z",
-      "lastPulledAt": "2026-10-09T03:25:49.211Z"
+      "lastPulledAt": "2026-12-21T20:59:56.210Z"
     },
     "414": {
       "id": 414,
