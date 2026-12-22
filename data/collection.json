@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 452,
-  "updatedAt": "2026-12-22T02:34:11.377Z",
+  "totalPulls": 453,
+  "updatedAt": "2026-12-22T09:28:11.029Z",
   "lastPull": {
-    "id": 428,
-    "name": "lopunny",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/428.png",
+    "id": 568,
+    "name": "trubbish",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/568.png",
     "types": [
-      "normal"
+      "poison"
     ],
-    "totalStats": 480,
-    "grade": "R",
-    "pulledAt": "2026-12-22T02:34:11.377Z"
+    "totalStats": 329,
+    "grade": "N",
+    "pulledAt": "2026-12-22T09:28:11.029Z"
   },
   "pulls": [
+    {
+      "id": 568,
+      "name": "trubbish",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/568.png",
+      "types": [
+        "poison"
+      ],
+      "totalStats": 329,
+      "grade": "N",
+      "pulledAt": "2026-12-22T09:28:11.029Z"
+    },
     {
       "id": 428,
       "name": "lopunny",
@@ -117,17 +128,6 @@
       "totalStats": 371,
       "grade": "N",
       "pulledAt": "2026-12-20T07:17:19.648Z"
-    },
-    {
-      "id": 65,
-      "name": "alakazam",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/65.png",
-      "types": [
-        "psychic"
-      ],
-      "totalStats": 500,
-      "grade": "SR",
-      "pulledAt": "2026-12-20T01:51:25.795Z"
     }
   ],
   "pokemon": {
@@ -3370,6 +3370,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-08T15:15:14.845Z",
       "lastPulledAt": "2026-11-08T15:15:14.845Z"
+    },
+    "568": {
+      "id": 568,
+      "name": "trubbish",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/568.png",
+      "types": [
+        "poison"
+      ],
+      "totalStats": 329,
+      "grade": "N",
+      "pulledAt": "2026-12-22T09:28:11.029Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-22T09:28:11.029Z",
+      "lastPulledAt": "2026-12-22T09:28:11.029Z"
     },
     "569": {
       "id": 569,
