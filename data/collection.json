@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 455,
-  "updatedAt": "2026-12-22T21:52:33.601Z",
+  "totalPulls": 456,
+  "updatedAt": "2026-12-23T01:50:48.237Z",
   "lastPull": {
-    "id": 83,
-    "name": "farfetchd",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/83.png",
+    "id": 64,
+    "name": "kadabra",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/64.png",
     "types": [
-      "normal",
-      "flying"
+      "psychic"
     ],
-    "totalStats": 377,
-    "grade": "N",
-    "pulledAt": "2026-12-22T21:52:33.601Z"
+    "totalStats": 400,
+    "grade": "R",
+    "pulledAt": "2026-12-23T01:50:48.237Z"
   },
   "pulls": [
+    {
+      "id": 64,
+      "name": "kadabra",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/64.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 400,
+      "grade": "R",
+      "pulledAt": "2026-12-23T01:50:48.237Z"
+    },
     {
       "id": 83,
       "name": "farfetchd",
@@ -118,18 +128,6 @@
       "totalStats": 280,
       "grade": "N",
       "pulledAt": "2026-12-20T20:51:56.552Z"
-    },
-    {
-      "id": 996,
-      "name": "frigibax",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/996.png",
-      "types": [
-        "dragon",
-        "ice"
-      ],
-      "totalStats": 320,
-      "grade": "N",
-      "pulledAt": "2026-12-20T17:52:14.409Z"
     }
   ],
   "pokemon": {
@@ -611,6 +609,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-06T06:59:15.630Z",
       "lastPulledAt": "2026-10-25T02:03:55.882Z"
+    },
+    "64": {
+      "id": 64,
+      "name": "kadabra",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/64.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 400,
+      "grade": "R",
+      "pulledAt": "2026-12-23T01:50:48.237Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-23T01:50:48.237Z",
+      "lastPulledAt": "2026-12-23T01:50:48.237Z"
     },
     "65": {
       "id": 65,
