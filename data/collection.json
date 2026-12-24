@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 460,
-  "updatedAt": "2026-12-24T00:58:44.876Z",
+  "totalPulls": 461,
+  "updatedAt": "2026-12-24T07:01:28.752Z",
   "lastPull": {
-    "id": 425,
-    "name": "drifloon",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/425.png",
+    "id": 785,
+    "name": "tapu-koko",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/785.png",
     "types": [
-      "ghost",
-      "flying"
+      "electric",
+      "fairy"
     ],
-    "totalStats": 348,
-    "grade": "N",
-    "pulledAt": "2026-12-24T00:58:44.876Z"
+    "totalStats": 570,
+    "grade": "SR",
+    "pulledAt": "2026-12-24T07:01:28.752Z"
   },
   "pulls": [
+    {
+      "id": 785,
+      "name": "tapu-koko",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/785.png",
+      "types": [
+        "electric",
+        "fairy"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-24T07:01:28.752Z"
+    },
     {
       "id": 425,
       "name": "drifloon",
@@ -116,18 +128,6 @@
       "totalStats": 480,
       "grade": "R",
       "pulledAt": "2026-12-22T02:34:11.377Z"
-    },
-    {
-      "id": 413,
-      "name": "wormadam-plant",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/413.png",
-      "types": [
-        "bug",
-        "grass"
-      ],
-      "totalStats": 424,
-      "grade": "R",
-      "pulledAt": "2026-12-21T20:59:56.210Z"
     }
   ],
   "pokemon": {
@@ -4655,10 +4655,10 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-10-06T23:04:19.541Z",
-      "count": 3,
-      "fusionLevel": 0,
+      "count": 4,
+      "fusionLevel": 1,
       "firstPulledAt": "2026-10-06T23:04:19.541Z",
-      "lastPulledAt": "2026-11-26T19:55:52.686Z"
+      "lastPulledAt": "2026-12-24T07:01:28.752Z"
     },
     "791": {
       "id": 791,
