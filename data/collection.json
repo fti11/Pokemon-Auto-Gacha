@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 462,
-  "updatedAt": "2026-12-24T14:46:21.468Z",
+  "totalPulls": 463,
+  "updatedAt": "2026-12-24T20:17:15.880Z",
   "lastPull": {
-    "id": 540,
-    "name": "sewaddle",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/540.png",
+    "id": 442,
+    "name": "spiritomb",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/442.png",
     "types": [
-      "bug",
-      "grass"
+      "ghost",
+      "dark"
     ],
-    "totalStats": 310,
-    "grade": "N",
-    "pulledAt": "2026-12-24T14:46:21.468Z"
+    "totalStats": 485,
+    "grade": "R",
+    "pulledAt": "2026-12-24T20:17:15.880Z"
   },
   "pulls": [
+    {
+      "id": 442,
+      "name": "spiritomb",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/442.png",
+      "types": [
+        "ghost",
+        "dark"
+      ],
+      "totalStats": 485,
+      "grade": "R",
+      "pulledAt": "2026-12-24T20:17:15.880Z"
+    },
     {
       "id": 540,
       "name": "sewaddle",
@@ -118,17 +130,6 @@
       "totalStats": 480,
       "grade": "R",
       "pulledAt": "2026-12-22T17:03:00.556Z"
-    },
-    {
-      "id": 568,
-      "name": "trubbish",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/568.png",
-      "types": [
-        "poison"
-      ],
-      "totalStats": 329,
-      "grade": "N",
-      "pulledAt": "2026-12-22T09:28:11.029Z"
     }
   ],
   "pokemon": {
@@ -2816,6 +2817,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-16T01:58:08.115Z",
       "lastPulledAt": "2026-10-31T01:36:01.105Z"
+    },
+    "442": {
+      "id": 442,
+      "name": "spiritomb",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/442.png",
+      "types": [
+        "ghost",
+        "dark"
+      ],
+      "totalStats": 485,
+      "grade": "R",
+      "pulledAt": "2026-12-24T20:17:15.880Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-24T20:17:15.880Z",
+      "lastPulledAt": "2026-12-24T20:17:15.880Z"
     },
     "449": {
       "id": 449,
