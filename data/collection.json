@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 464,
-  "updatedAt": "2026-12-25T00:18:36.450Z",
+  "totalPulls": 465,
+  "updatedAt": "2026-12-25T06:20:57.558Z",
   "lastPull": {
-    "id": 210,
-    "name": "granbull",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/210.png",
+    "id": 180,
+    "name": "flaaffy",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/180.png",
     "types": [
-      "fairy"
+      "electric"
     ],
-    "totalStats": 450,
-    "grade": "R",
-    "pulledAt": "2026-12-25T00:18:36.450Z"
+    "totalStats": 365,
+    "grade": "N",
+    "pulledAt": "2026-12-25T06:20:57.558Z"
   },
   "pulls": [
+    {
+      "id": 180,
+      "name": "flaaffy",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/180.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 365,
+      "grade": "N",
+      "pulledAt": "2026-12-25T06:20:57.558Z"
+    },
     {
       "id": 210,
       "name": "granbull",
@@ -116,18 +127,6 @@
       "totalStats": 400,
       "grade": "R",
       "pulledAt": "2026-12-23T01:50:48.237Z"
-    },
-    {
-      "id": 83,
-      "name": "farfetchd",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/83.png",
-      "types": [
-        "normal",
-        "flying"
-      ],
-      "totalStats": 377,
-      "grade": "N",
-      "pulledAt": "2026-12-22T21:52:33.601Z"
     }
   ],
   "pokemon": {
@@ -1424,10 +1423,10 @@
       "totalStats": 365,
       "grade": "N",
       "pulledAt": "2026-09-22T21:59:28.107Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-22T21:59:28.107Z",
-      "lastPulledAt": "2026-11-14T23:50:01.307Z"
+      "lastPulledAt": "2026-12-25T06:20:57.558Z"
     },
     "181": {
       "id": 181,
