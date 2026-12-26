@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 469,
-  "updatedAt": "2026-12-26T03:18:02.841Z",
+  "totalPulls": 470,
+  "updatedAt": "2026-12-26T10:12:20.197Z",
   "lastPull": {
-    "id": 252,
-    "name": "treecko",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/252.png",
+    "id": 338,
+    "name": "solrock",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/338.png",
     "types": [
-      "grass"
+      "rock",
+      "psychic"
     ],
-    "totalStats": 310,
-    "grade": "N",
-    "pulledAt": "2026-12-26T03:18:02.841Z"
+    "totalStats": 460,
+    "grade": "R",
+    "pulledAt": "2026-12-26T10:12:20.197Z"
   },
   "pulls": [
+    {
+      "id": 338,
+      "name": "solrock",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/338.png",
+      "types": [
+        "rock",
+        "psychic"
+      ],
+      "totalStats": 460,
+      "grade": "R",
+      "pulledAt": "2026-12-26T10:12:20.197Z"
+    },
     {
       "id": 252,
       "name": "treecko",
@@ -116,18 +129,6 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-12-24T07:01:28.752Z"
-    },
-    {
-      "id": 425,
-      "name": "drifloon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/425.png",
-      "types": [
-        "ghost",
-        "flying"
-      ],
-      "totalStats": 348,
-      "grade": "N",
-      "pulledAt": "2026-12-24T00:58:44.876Z"
     }
   ],
   "pokemon": {
@@ -2296,10 +2297,10 @@
       "totalStats": 460,
       "grade": "R",
       "pulledAt": "2026-10-22T01:47:11.863Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-22T01:47:11.863Z",
-      "lastPulledAt": "2026-10-22T01:47:11.863Z"
+      "lastPulledAt": "2026-12-26T10:12:20.197Z"
     },
     "341": {
       "id": 341,
