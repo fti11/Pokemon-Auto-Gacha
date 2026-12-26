@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 470,
-  "updatedAt": "2026-12-26T10:12:20.197Z",
+  "totalPulls": 471,
+  "updatedAt": "2026-12-26T16:26:11.778Z",
   "lastPull": {
-    "id": 338,
-    "name": "solrock",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/338.png",
+    "id": 1002,
+    "name": "chien-pao",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1002.png",
     "types": [
-      "rock",
-      "psychic"
+      "dark",
+      "ice"
     ],
-    "totalStats": 460,
-    "grade": "R",
-    "pulledAt": "2026-12-26T10:12:20.197Z"
+    "totalStats": 570,
+    "grade": "SR",
+    "pulledAt": "2026-12-26T16:26:11.778Z"
   },
   "pulls": [
+    {
+      "id": 1002,
+      "name": "chien-pao",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1002.png",
+      "types": [
+        "dark",
+        "ice"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-26T16:26:11.778Z"
+    },
     {
       "id": 338,
       "name": "solrock",
@@ -117,18 +129,6 @@
       "totalStats": 310,
       "grade": "N",
       "pulledAt": "2026-12-24T14:46:21.468Z"
-    },
-    {
-      "id": 785,
-      "name": "tapu-koko",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/785.png",
-      "types": [
-        "electric",
-        "fairy"
-      ],
-      "totalStats": 570,
-      "grade": "SR",
-      "pulledAt": "2026-12-24T07:01:28.752Z"
     }
   ],
   "pokemon": {
@@ -5998,6 +5998,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-05T17:51:38.406Z",
       "lastPulledAt": "2026-11-05T17:51:38.406Z"
+    },
+    "1002": {
+      "id": 1002,
+      "name": "chien-pao",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1002.png",
+      "types": [
+        "dark",
+        "ice"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-26T16:26:11.778Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-26T16:26:11.778Z",
+      "lastPulledAt": "2026-12-26T16:26:11.778Z"
     },
     "1006": {
       "id": 1006,
