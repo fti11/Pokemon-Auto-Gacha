@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 473,
-  "updatedAt": "2026-12-26T23:40:45.988Z",
+  "totalPulls": 474,
+  "updatedAt": "2026-12-27T02:52:44.892Z",
   "lastPull": {
-    "id": 689,
-    "name": "barbaracle",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/689.png",
+    "id": 722,
+    "name": "rowlet",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/722.png",
     "types": [
-      "rock",
-      "water"
+      "grass",
+      "flying"
     ],
-    "totalStats": 500,
-    "grade": "SR",
-    "pulledAt": "2026-12-26T23:40:45.988Z"
+    "totalStats": 320,
+    "grade": "N",
+    "pulledAt": "2026-12-27T02:52:44.892Z"
   },
   "pulls": [
+    {
+      "id": 722,
+      "name": "rowlet",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/722.png",
+      "types": [
+        "grass",
+        "flying"
+      ],
+      "totalStats": 320,
+      "grade": "N",
+      "pulledAt": "2026-12-27T02:52:44.892Z"
+    },
     {
       "id": 689,
       "name": "barbaracle",
@@ -118,17 +130,6 @@
       "totalStats": 365,
       "grade": "N",
       "pulledAt": "2026-12-25T06:20:57.558Z"
-    },
-    {
-      "id": 210,
-      "name": "granbull",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/210.png",
-      "types": [
-        "fairy"
-      ],
-      "totalStats": 450,
-      "grade": "R",
-      "pulledAt": "2026-12-25T00:18:36.450Z"
     }
   ],
   "pokemon": {
@@ -4468,10 +4469,10 @@
       "totalStats": 320,
       "grade": "N",
       "pulledAt": "2026-10-17T17:57:29.908Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-17T17:57:29.908Z",
-      "lastPulledAt": "2026-10-17T17:57:29.908Z"
+      "lastPulledAt": "2026-12-27T02:52:44.892Z"
     },
     "724": {
       "id": 724,
