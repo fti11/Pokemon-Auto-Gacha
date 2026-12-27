@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 474,
-  "updatedAt": "2026-12-27T02:52:44.892Z",
+  "totalPulls": 475,
+  "updatedAt": "2026-12-27T09:35:48.511Z",
   "lastPull": {
-    "id": 722,
-    "name": "rowlet",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/722.png",
+    "id": 439,
+    "name": "mime-jr",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/439.png",
     "types": [
-      "grass",
-      "flying"
+      "psychic",
+      "fairy"
     ],
-    "totalStats": 320,
+    "totalStats": 310,
     "grade": "N",
-    "pulledAt": "2026-12-27T02:52:44.892Z"
+    "pulledAt": "2026-12-27T09:35:48.511Z"
   },
   "pulls": [
+    {
+      "id": 439,
+      "name": "mime-jr",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/439.png",
+      "types": [
+        "psychic",
+        "fairy"
+      ],
+      "totalStats": 310,
+      "grade": "N",
+      "pulledAt": "2026-12-27T09:35:48.511Z"
+    },
     {
       "id": 722,
       "name": "rowlet",
@@ -119,17 +131,6 @@
       "totalStats": 523,
       "grade": "SR",
       "pulledAt": "2026-12-25T14:07:30.751Z"
-    },
-    {
-      "id": 180,
-      "name": "flaaffy",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/180.png",
-      "types": [
-        "electric"
-      ],
-      "totalStats": 365,
-      "grade": "N",
-      "pulledAt": "2026-12-25T06:20:57.558Z"
     }
   ],
   "pokemon": {
@@ -2878,6 +2879,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-07T15:06:49.238Z",
       "lastPulledAt": "2026-11-07T15:06:49.238Z"
+    },
+    "439": {
+      "id": 439,
+      "name": "mime-jr",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/439.png",
+      "types": [
+        "psychic",
+        "fairy"
+      ],
+      "totalStats": 310,
+      "grade": "N",
+      "pulledAt": "2026-12-27T09:35:48.511Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-27T09:35:48.511Z",
+      "lastPulledAt": "2026-12-27T09:35:48.511Z"
     },
     "441": {
       "id": 441,
