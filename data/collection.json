@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 479,
-  "updatedAt": "2026-12-28T07:10:49.601Z",
+  "totalPulls": 480,
+  "updatedAt": "2026-12-28T17:51:05.911Z",
   "lastPull": {
-    "id": 431,
-    "name": "glameow",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/431.png",
+    "id": 645,
+    "name": "landorus-incarnate",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/645.png",
     "types": [
-      "normal"
+      "ground",
+      "flying"
     ],
-    "totalStats": 310,
-    "grade": "N",
-    "pulledAt": "2026-12-28T07:10:49.601Z"
+    "totalStats": 600,
+    "grade": "SSR",
+    "pulledAt": "2026-12-28T17:51:05.911Z"
   },
   "pulls": [
+    {
+      "id": 645,
+      "name": "landorus-incarnate",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/645.png",
+      "types": [
+        "ground",
+        "flying"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-28T17:51:05.911Z"
+    },
     {
       "id": 431,
       "name": "glameow",
@@ -119,18 +132,6 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-12-26T16:26:11.778Z"
-    },
-    {
-      "id": 338,
-      "name": "solrock",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/338.png",
-      "types": [
-        "rock",
-        "psychic"
-      ],
-      "totalStats": 460,
-      "grade": "R",
-      "pulledAt": "2026-12-26T10:12:20.197Z"
     }
   ],
   "pokemon": {
@@ -4054,6 +4055,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-21T06:35:48.708Z",
       "lastPulledAt": "2026-10-21T06:35:48.708Z"
+    },
+    "645": {
+      "id": 645,
+      "name": "landorus-incarnate",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/645.png",
+      "types": [
+        "ground",
+        "flying"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-28T17:51:05.911Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-28T17:51:05.911Z",
+      "lastPulledAt": "2026-12-28T17:51:05.911Z"
     },
     "652": {
       "id": 652,
