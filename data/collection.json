@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 478,
-  "updatedAt": "2026-12-28T00:28:23.393Z",
+  "totalPulls": 479,
+  "updatedAt": "2026-12-28T07:10:49.601Z",
   "lastPull": {
-    "id": 859,
-    "name": "impidimp",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/859.png",
+    "id": 431,
+    "name": "glameow",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/431.png",
     "types": [
-      "dark",
-      "fairy"
+      "normal"
     ],
-    "totalStats": 265,
+    "totalStats": 310,
     "grade": "N",
-    "pulledAt": "2026-12-28T00:28:23.393Z"
+    "pulledAt": "2026-12-28T07:10:49.601Z"
   },
   "pulls": [
+    {
+      "id": 431,
+      "name": "glameow",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/431.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 310,
+      "grade": "N",
+      "pulledAt": "2026-12-28T07:10:49.601Z"
+    },
     {
       "id": 859,
       "name": "impidimp",
@@ -121,17 +131,6 @@
       "totalStats": 460,
       "grade": "R",
       "pulledAt": "2026-12-26T10:12:20.197Z"
-    },
-    {
-      "id": 252,
-      "name": "treecko",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/252.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 310,
-      "grade": "N",
-      "pulledAt": "2026-12-26T03:18:02.841Z"
     }
   ],
   "pokemon": {
@@ -2829,10 +2828,10 @@
       "totalStats": 310,
       "grade": "N",
       "pulledAt": "2026-09-18T23:01:42.944Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-18T23:01:42.944Z",
-      "lastPulledAt": "2026-12-25T23:34:00.058Z"
+      "lastPulledAt": "2026-12-28T07:10:49.601Z"
     },
     "432": {
       "id": 432,
