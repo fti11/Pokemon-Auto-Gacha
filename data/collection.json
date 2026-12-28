@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 477,
-  "updatedAt": "2026-12-27T20:57:08.478Z",
+  "totalPulls": 478,
+  "updatedAt": "2026-12-28T00:28:23.393Z",
   "lastPull": {
-    "id": 796,
-    "name": "xurkitree",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/796.png",
+    "id": 859,
+    "name": "impidimp",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/859.png",
     "types": [
-      "electric"
+      "dark",
+      "fairy"
     ],
-    "totalStats": 570,
-    "grade": "SR",
-    "pulledAt": "2026-12-27T20:57:08.478Z"
+    "totalStats": 265,
+    "grade": "N",
+    "pulledAt": "2026-12-28T00:28:23.393Z"
   },
   "pulls": [
+    {
+      "id": 859,
+      "name": "impidimp",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/859.png",
+      "types": [
+        "dark",
+        "fairy"
+      ],
+      "totalStats": 265,
+      "grade": "N",
+      "pulledAt": "2026-12-28T00:28:23.393Z"
+    },
     {
       "id": 796,
       "name": "xurkitree",
@@ -119,17 +132,6 @@
       "totalStats": 310,
       "grade": "N",
       "pulledAt": "2026-12-26T03:18:02.841Z"
-    },
-    {
-      "id": 431,
-      "name": "glameow",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/431.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 310,
-      "grade": "N",
-      "pulledAt": "2026-12-25T23:34:00.058Z"
     }
   ],
   "pokemon": {
@@ -5205,6 +5207,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-19T04:34:01.953Z",
       "lastPulledAt": "2026-11-19T04:34:01.953Z"
+    },
+    "859": {
+      "id": 859,
+      "name": "impidimp",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/859.png",
+      "types": [
+        "dark",
+        "fairy"
+      ],
+      "totalStats": 265,
+      "grade": "N",
+      "pulledAt": "2026-12-28T00:28:23.393Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-28T00:28:23.393Z",
+      "lastPulledAt": "2026-12-28T00:28:23.393Z"
     },
     "860": {
       "id": 860,
