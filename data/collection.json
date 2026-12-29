@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 480,
-  "updatedAt": "2026-12-28T17:51:05.911Z",
+  "totalPulls": 481,
+  "updatedAt": "2026-12-29T01:20:11.840Z",
   "lastPull": {
-    "id": 645,
-    "name": "landorus-incarnate",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/645.png",
+    "id": 439,
+    "name": "mime-jr",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/439.png",
     "types": [
-      "ground",
-      "flying"
+      "psychic",
+      "fairy"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2026-12-28T17:51:05.911Z"
+    "totalStats": 310,
+    "grade": "N",
+    "pulledAt": "2026-12-29T01:20:11.840Z"
   },
   "pulls": [
+    {
+      "id": 439,
+      "name": "mime-jr",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/439.png",
+      "types": [
+        "psychic",
+        "fairy"
+      ],
+      "totalStats": 310,
+      "grade": "N",
+      "pulledAt": "2026-12-29T01:20:11.840Z"
+    },
     {
       "id": 645,
       "name": "landorus-incarnate",
@@ -120,18 +132,6 @@
       "totalStats": 278,
       "grade": "N",
       "pulledAt": "2026-12-26T20:14:43.230Z"
-    },
-    {
-      "id": 1002,
-      "name": "chien-pao",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1002.png",
-      "types": [
-        "dark",
-        "ice"
-      ],
-      "totalStats": 570,
-      "grade": "SR",
-      "pulledAt": "2026-12-26T16:26:11.778Z"
     }
   ],
   "pokemon": {
@@ -2892,10 +2892,10 @@
       "totalStats": 310,
       "grade": "N",
       "pulledAt": "2026-12-27T09:35:48.511Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-27T09:35:48.511Z",
-      "lastPulledAt": "2026-12-27T09:35:48.511Z"
+      "lastPulledAt": "2026-12-29T01:20:11.840Z"
     },
     "441": {
       "id": 441,
