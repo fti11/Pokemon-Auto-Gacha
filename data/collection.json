@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 481,
-  "updatedAt": "2026-12-29T01:20:11.840Z",
+  "totalPulls": 482,
+  "updatedAt": "2026-12-29T08:26:17.262Z",
   "lastPull": {
-    "id": 439,
-    "name": "mime-jr",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/439.png",
+    "id": 891,
+    "name": "kubfu",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/891.png",
     "types": [
-      "psychic",
-      "fairy"
+      "fighting"
     ],
-    "totalStats": 310,
+    "totalStats": 385,
     "grade": "N",
-    "pulledAt": "2026-12-29T01:20:11.840Z"
+    "pulledAt": "2026-12-29T08:26:17.262Z"
   },
   "pulls": [
+    {
+      "id": 891,
+      "name": "kubfu",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/891.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 385,
+      "grade": "N",
+      "pulledAt": "2026-12-29T08:26:17.262Z"
+    },
     {
       "id": 439,
       "name": "mime-jr",
@@ -120,18 +130,6 @@
       "totalStats": 500,
       "grade": "SR",
       "pulledAt": "2026-12-26T23:40:45.988Z"
-    },
-    {
-      "id": 281,
-      "name": "kirlia",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/281.png",
-      "types": [
-        "psychic",
-        "fairy"
-      ],
-      "totalStats": 278,
-      "grade": "N",
-      "pulledAt": "2026-12-26T20:14:43.230Z"
     }
   ],
   "pokemon": {
@@ -5360,10 +5358,10 @@
       "totalStats": 385,
       "grade": "N",
       "pulledAt": "2026-12-02T16:29:09.941Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-02T16:29:09.941Z",
-      "lastPulledAt": "2026-12-02T16:29:09.941Z"
+      "lastPulledAt": "2026-12-29T08:26:17.262Z"
     },
     "892": {
       "id": 892,
