@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 482,
-  "updatedAt": "2026-12-29T08:26:17.262Z",
+  "totalPulls": 483,
+  "updatedAt": "2026-12-29T16:40:16.495Z",
   "lastPull": {
-    "id": 891,
-    "name": "kubfu",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/891.png",
+    "id": 44,
+    "name": "gloom",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/44.png",
     "types": [
-      "fighting"
+      "grass",
+      "poison"
     ],
-    "totalStats": 385,
+    "totalStats": 395,
     "grade": "N",
-    "pulledAt": "2026-12-29T08:26:17.262Z"
+    "pulledAt": "2026-12-29T16:40:16.495Z"
   },
   "pulls": [
+    {
+      "id": 44,
+      "name": "gloom",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/44.png",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "totalStats": 395,
+      "grade": "N",
+      "pulledAt": "2026-12-29T16:40:16.495Z"
+    },
     {
       "id": 891,
       "name": "kubfu",
@@ -118,18 +131,6 @@
       "totalStats": 320,
       "grade": "N",
       "pulledAt": "2026-12-27T02:52:44.892Z"
-    },
-    {
-      "id": 689,
-      "name": "barbaracle",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/689.png",
-      "types": [
-        "rock",
-        "water"
-      ],
-      "totalStats": 500,
-      "grade": "SR",
-      "pulledAt": "2026-12-26T23:40:45.988Z"
     }
   ],
   "pokemon": {
@@ -458,6 +459,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-07T20:48:05.903Z",
       "lastPulledAt": "2026-10-22T23:34:32.726Z"
+    },
+    "44": {
+      "id": 44,
+      "name": "gloom",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/44.png",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "totalStats": 395,
+      "grade": "N",
+      "pulledAt": "2026-12-29T16:40:16.495Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-29T16:40:16.495Z",
+      "lastPulledAt": "2026-12-29T16:40:16.495Z"
     },
     "45": {
       "id": 45,
