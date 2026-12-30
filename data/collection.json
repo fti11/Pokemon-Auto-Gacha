@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 484,
-  "updatedAt": "2026-12-29T22:26:11.671Z",
+  "totalPulls": 485,
+  "updatedAt": "2026-12-30T02:51:52.528Z",
   "lastPull": {
-    "id": 862,
-    "name": "obstagoon",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/862.png",
+    "id": 402,
+    "name": "kricketune",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/402.png",
     "types": [
-      "dark",
-      "normal"
+      "bug"
     ],
-    "totalStats": 520,
-    "grade": "SR",
-    "pulledAt": "2026-12-29T22:26:11.671Z"
+    "totalStats": 384,
+    "grade": "N",
+    "pulledAt": "2026-12-30T02:51:52.528Z"
   },
   "pulls": [
+    {
+      "id": 402,
+      "name": "kricketune",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/402.png",
+      "types": [
+        "bug"
+      ],
+      "totalStats": 384,
+      "grade": "N",
+      "pulledAt": "2026-12-30T02:51:52.528Z"
+    },
     {
       "id": 862,
       "name": "obstagoon",
@@ -119,18 +129,6 @@
       "totalStats": 435,
       "grade": "R",
       "pulledAt": "2026-12-27T16:33:59.999Z"
-    },
-    {
-      "id": 439,
-      "name": "mime-jr",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/439.png",
-      "types": [
-        "psychic",
-        "fairy"
-      ],
-      "totalStats": 310,
-      "grade": "N",
-      "pulledAt": "2026-12-27T09:35:48.511Z"
     }
   ],
   "pokemon": {
@@ -2648,6 +2646,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-27T22:51:32.126Z",
       "lastPulledAt": "2026-10-27T22:51:32.126Z"
+    },
+    "402": {
+      "id": 402,
+      "name": "kricketune",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/402.png",
+      "types": [
+        "bug"
+      ],
+      "totalStats": 384,
+      "grade": "N",
+      "pulledAt": "2026-12-30T02:51:52.528Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-30T02:51:52.528Z",
+      "lastPulledAt": "2026-12-30T02:51:52.528Z"
     },
     "405": {
       "id": 405,
