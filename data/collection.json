@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 490,
-  "updatedAt": "2026-12-31T10:57:39.921Z",
+  "totalPulls": 491,
+  "updatedAt": "2026-12-31T18:21:25.969Z",
   "lastPull": {
-    "id": 76,
-    "name": "golem",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/76.png",
+    "id": 109,
+    "name": "koffing",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/109.png",
     "types": [
-      "rock",
-      "ground"
+      "poison"
     ],
-    "totalStats": 495,
-    "grade": "R",
-    "pulledAt": "2026-12-31T10:57:39.921Z"
+    "totalStats": 340,
+    "grade": "N",
+    "pulledAt": "2026-12-31T18:21:25.969Z"
   },
   "pulls": [
+    {
+      "id": 109,
+      "name": "koffing",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/109.png",
+      "types": [
+        "poison"
+      ],
+      "totalStats": 340,
+      "grade": "N",
+      "pulledAt": "2026-12-31T18:21:25.969Z"
+    },
     {
       "id": 76,
       "name": "golem",
@@ -120,18 +130,6 @@
       "totalStats": 385,
       "grade": "N",
       "pulledAt": "2026-12-29T08:26:17.262Z"
-    },
-    {
-      "id": 439,
-      "name": "mime-jr",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/439.png",
-      "types": [
-        "psychic",
-        "fairy"
-      ],
-      "totalStats": 310,
-      "grade": "N",
-      "pulledAt": "2026-12-29T01:20:11.840Z"
     }
   ],
   "pokemon": {
@@ -953,10 +951,10 @@
       "totalStats": 340,
       "grade": "N",
       "pulledAt": "2026-11-01T20:39:13.426Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-01T20:39:13.426Z",
-      "lastPulledAt": "2026-11-01T20:39:13.426Z"
+      "lastPulledAt": "2026-12-31T18:21:25.969Z"
     },
     "110": {
       "id": 110,
