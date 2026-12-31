@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 491,
-  "updatedAt": "2026-12-31T18:21:25.969Z",
+  "totalPulls": 492,
+  "updatedAt": "2026-12-31T23:46:39.052Z",
   "lastPull": {
-    "id": 109,
-    "name": "koffing",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/109.png",
+    "id": 787,
+    "name": "tapu-bulu",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/787.png",
     "types": [
-      "poison"
+      "grass",
+      "fairy"
     ],
-    "totalStats": 340,
-    "grade": "N",
-    "pulledAt": "2026-12-31T18:21:25.969Z"
+    "totalStats": 570,
+    "grade": "SR",
+    "pulledAt": "2026-12-31T23:46:39.052Z"
   },
   "pulls": [
+    {
+      "id": 787,
+      "name": "tapu-bulu",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/787.png",
+      "types": [
+        "grass",
+        "fairy"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-31T23:46:39.052Z"
+    },
     {
       "id": 109,
       "name": "koffing",
@@ -119,17 +132,6 @@
       "totalStats": 395,
       "grade": "N",
       "pulledAt": "2026-12-29T16:40:16.495Z"
-    },
-    {
-      "id": 891,
-      "name": "kubfu",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/891.png",
-      "types": [
-        "fighting"
-      ],
-      "totalStats": 385,
-      "grade": "N",
-      "pulledAt": "2026-12-29T08:26:17.262Z"
     }
   ],
   "pokemon": {
@@ -4913,6 +4915,22 @@
       "fusionLevel": 1,
       "firstPulledAt": "2026-10-06T23:04:19.541Z",
       "lastPulledAt": "2026-12-24T07:01:28.752Z"
+    },
+    "787": {
+      "id": 787,
+      "name": "tapu-bulu",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/787.png",
+      "types": [
+        "grass",
+        "fairy"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-31T23:46:39.052Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-31T23:46:39.052Z",
+      "lastPulledAt": "2026-12-31T23:46:39.052Z"
     },
     "791": {
       "id": 791,
