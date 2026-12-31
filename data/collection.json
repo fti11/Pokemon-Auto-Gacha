@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 489,
-  "updatedAt": "2026-12-31T03:13:40.576Z",
+  "totalPulls": 490,
+  "updatedAt": "2026-12-31T10:57:39.921Z",
   "lastPull": {
-    "id": 723,
-    "name": "dartrix",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/723.png",
+    "id": 76,
+    "name": "golem",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/76.png",
     "types": [
-      "grass",
-      "flying"
+      "rock",
+      "ground"
     ],
-    "totalStats": 420,
+    "totalStats": 495,
     "grade": "R",
-    "pulledAt": "2026-12-31T03:13:40.576Z"
+    "pulledAt": "2026-12-31T10:57:39.921Z"
   },
   "pulls": [
+    {
+      "id": 76,
+      "name": "golem",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/76.png",
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2026-12-31T10:57:39.921Z"
+    },
     {
       "id": 723,
       "name": "dartrix",
@@ -120,18 +132,6 @@
       "totalStats": 310,
       "grade": "N",
       "pulledAt": "2026-12-29T01:20:11.840Z"
-    },
-    {
-      "id": 645,
-      "name": "landorus-incarnate",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/645.png",
-      "types": [
-        "ground",
-        "flying"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-12-28T17:51:05.911Z"
     }
   ],
   "pokemon": {
@@ -722,6 +722,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-25T19:18:23.067Z",
       "lastPulledAt": "2026-11-25T19:18:23.067Z"
+    },
+    "76": {
+      "id": 76,
+      "name": "golem",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/76.png",
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2026-12-31T10:57:39.921Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-31T10:57:39.921Z",
+      "lastPulledAt": "2026-12-31T10:57:39.921Z"
     },
     "79": {
       "id": 79,
