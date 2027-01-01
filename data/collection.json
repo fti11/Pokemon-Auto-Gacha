@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 494,
-  "updatedAt": "2027-01-01T12:36:44.813Z",
+  "totalPulls": 495,
+  "updatedAt": "2027-01-01T20:25:10.597Z",
   "lastPull": {
-    "id": 627,
-    "name": "rufflet",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/627.png",
+    "id": 178,
+    "name": "xatu",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/178.png",
     "types": [
-      "normal",
+      "psychic",
       "flying"
     ],
-    "totalStats": 350,
-    "grade": "N",
-    "pulledAt": "2027-01-01T12:36:44.813Z"
+    "totalStats": 470,
+    "grade": "R",
+    "pulledAt": "2027-01-01T20:25:10.597Z"
   },
   "pulls": [
+    {
+      "id": 178,
+      "name": "xatu",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/178.png",
+      "types": [
+        "psychic",
+        "flying"
+      ],
+      "totalStats": 470,
+      "grade": "R",
+      "pulledAt": "2027-01-01T20:25:10.597Z"
+    },
     {
       "id": 627,
       "name": "rufflet",
@@ -121,17 +133,6 @@
       "totalStats": 530,
       "grade": "SR",
       "pulledAt": "2026-12-30T10:02:50.939Z"
-    },
-    {
-      "id": 402,
-      "name": "kricketune",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/402.png",
-      "types": [
-        "bug"
-      ],
-      "totalStats": 384,
-      "grade": "N",
-      "pulledAt": "2026-12-30T02:51:52.528Z"
     }
   ],
   "pokemon": {
@@ -1450,6 +1451,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-17T07:08:25.104Z",
       "lastPulledAt": "2026-12-17T07:08:25.104Z"
+    },
+    "178": {
+      "id": 178,
+      "name": "xatu",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/178.png",
+      "types": [
+        "psychic",
+        "flying"
+      ],
+      "totalStats": 470,
+      "grade": "R",
+      "pulledAt": "2027-01-01T20:25:10.597Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2027-01-01T20:25:10.597Z",
+      "lastPulledAt": "2027-01-01T20:25:10.597Z"
     },
     "179": {
       "id": 179,
