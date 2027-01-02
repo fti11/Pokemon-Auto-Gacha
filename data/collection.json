@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 497,
-  "updatedAt": "2027-01-02T07:56:39.848Z",
+  "totalPulls": 498,
+  "updatedAt": "2027-01-02T14:58:30.716Z",
   "lastPull": {
-    "id": 712,
-    "name": "bergmite",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/712.png",
+    "id": 792,
+    "name": "lunala",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/792.png",
     "types": [
-      "ice"
+      "psychic",
+      "ghost"
     ],
-    "totalStats": 304,
-    "grade": "N",
-    "pulledAt": "2027-01-02T07:56:39.848Z"
+    "totalStats": 680,
+    "grade": "SSR",
+    "pulledAt": "2027-01-02T14:58:30.716Z"
   },
   "pulls": [
+    {
+      "id": 792,
+      "name": "lunala",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/792.png",
+      "types": [
+        "psychic",
+        "ghost"
+      ],
+      "totalStats": 680,
+      "grade": "SSR",
+      "pulledAt": "2027-01-02T14:58:30.716Z"
+    },
     {
       "id": 712,
       "name": "bergmite",
@@ -119,18 +132,6 @@
       "totalStats": 420,
       "grade": "R",
       "pulledAt": "2026-12-31T03:13:40.576Z"
-    },
-    {
-      "id": 756,
-      "name": "shiinotic",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/756.png",
-      "types": [
-        "grass",
-        "fairy"
-      ],
-      "totalStats": 405,
-      "grade": "R",
-      "pulledAt": "2026-12-30T22:55:28.130Z"
     }
   ],
   "pokemon": {
@@ -4994,6 +4995,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-19T12:44:41.587Z",
       "lastPulledAt": "2026-12-19T12:44:41.587Z"
+    },
+    "792": {
+      "id": 792,
+      "name": "lunala",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/792.png",
+      "types": [
+        "psychic",
+        "ghost"
+      ],
+      "totalStats": 680,
+      "grade": "SSR",
+      "pulledAt": "2027-01-02T14:58:30.716Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2027-01-02T14:58:30.716Z",
+      "lastPulledAt": "2027-01-02T14:58:30.716Z"
     },
     "796": {
       "id": 796,
